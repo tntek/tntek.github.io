@@ -1,3 +1,33 @@
+(function () {
+    var button = document.querySelector('.header-hamburger');
+    var navigation = document.getElementById('site-navigation');
+    if (!button || !navigation) return;
+
+    var narrow = window.matchMedia('(max-width: 970px)');
+    function setExpanded(expanded) {
+        button.setAttribute('aria-expanded', String(expanded));
+    }
+    button.addEventListener('click', function () {
+        setExpanded(button.getAttribute('aria-expanded') !== 'true');
+    });
+    document.addEventListener('click', function (event) {
+        if (!button.contains(event.target) && (!navigation.contains(event.target) || event.target.closest('a'))) {
+            setExpanded(false);
+        }
+    });
+    document.addEventListener('keydown', function (event) {
+        if (event.key === 'Escape' && button.getAttribute('aria-expanded') === 'true') {
+            setExpanded(false);
+            button.focus();
+        }
+    });
+    window.addEventListener('resize', function () {
+        if (!narrow.matches) setExpanded(false);
+    });
+})();
+
+var staticYearLinks = window.matchMedia('(max-width: 970px), (prefers-reduced-motion: reduce)');
+
 var radius = 100;
 var dtr = Math.PI/180;
 var d=300;
@@ -17,12 +47,13 @@ var howElliptical=1;
 var aA=null;
 var oDiv=null;
 
-window.onload=function ()
+window.addEventListener('load', function ()
 {
 	var i=0;
 	var oTag=null;
 	
 	oDiv=document.getElementById('tagsList');
+	if (!oDiv) return;
 	
 	aA=oDiv.getElementsByTagName('a');
 	
@@ -62,10 +93,11 @@ window.onload=function ()
 	};
 	
 	setInterval(update, 30);
-};
+});
 
 function update()
 {
+	if (staticYearLinks.matches) return;
 	var a;
 	var b;
 	
@@ -167,26 +199,27 @@ function positionAll()
 	var aTmp=[];
 	var oFragment=document.createDocumentFragment();
 	
-	//�������
 	for(i=0;i<aA.length;i++)
 	{
 		aTmp.push(aA[i]);
 	}
 	
-	aTmp.sort
-	(
-		function ()
+	if (!staticYearLinks.matches) {
+		aTmp.sort
+		(
+			function ()
+			{
+				return Math.random()<0.5?1:-1;
+			}
+		);
+		
+		for(i=0;i<aTmp.length;i++)
 		{
-			return Math.random()<0.5?1:-1;
+			oFragment.appendChild(aTmp[i]);
 		}
-	);
-	
-	for(i=0;i<aTmp.length;i++)
-	{
-		oFragment.appendChild(aTmp[i]);
+		
+		oDiv.appendChild(oFragment);
 	}
-	
-	oDiv.appendChild(oFragment);
 	
 	for( var i=1; i<max+1; i++){
 		if( distr )
@@ -199,7 +232,6 @@ function positionAll()
 			phi = Math.random()*(Math.PI);
 			theta = Math.random()*(2*Math.PI);
 		}
-		//����任
 		mcList[i-1].cx = radius * Math.cos(theta)*Math.sin(phi);
 		mcList[i-1].cy = radius * Math.sin(theta)*Math.sin(phi);
 		mcList[i-1].cz = radius * Math.cos(phi);

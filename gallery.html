@@ -69,10 +69,6 @@
         .svg-inline--fa.fa-fw {
             width: var(--fa-fw-width, 1.25em);
         }
-            /* font-size: 2em;
-            line-height: 0.03125em;
-            vertical-align: -0.1875em;
-        } */
 
         .fa-fw {
             text-align: center;
@@ -667,12 +663,9 @@
             color: var(--fa-inverse, #fff);
         }
     </style>
-    <!-- <link rel="icon" href="photos/tau.ico"> -->
     <meta name="viewport" content="width=device-width,initial-scale=1">
     <meta name="theme-color" content="#000000">
     <meta name="description" content="Xiaoxiao&#39;s Lab Web site created using create-react-app">
-    <!-- <link rel="apple-touch-icon" href="https://tea.ece.ubc.ca/logo192.png"> -->
-    <!-- <link rel="manifest" href="https://tea.ece.ubc.ca/manifest.json"> -->
     <link rel="stylesheet" href="./css/bootstrap.min.css">
     <link rel="stylesheet" href="./css/font-awesome.min.css">
     <link rel="stylesheet" href="./css/code.css">
@@ -680,6 +673,31 @@
     <link href="./css/mainchunk.css" rel="stylesheet">
     <link href="./css/enhance.css" rel="stylesheet">
     <style type="text/css">
+        #gallery .window {
+            width: calc(100% - 32px);
+            max-width: 760px;
+        }
+
+        #gallery .carousel-inner {
+            aspect-ratio: 4 / 3;
+            border-radius: 8px;
+            background: #f2f4f6;
+        }
+
+        #gallery .carousel-item {
+            height: 100%;
+        }
+
+        #gallery .carousel-item .galStyle {
+            height: 100% !important;
+            border-radius: 0;
+            object-fit: cover;
+        }
+
+        #gallery .galStyle.gallery-crop-upper {
+            object-position: center 32%;
+        }
+
         .styles_typicalWrapper__1_Uvh::after {
             content: "|";
             animation: styles_blink__2CKyC 1s infinite step-start;
@@ -701,17 +719,16 @@
                     <div class="header">
                         <div class="header-container">
                             <div class="header-parent">
-                                <div class="header-hamburger"><svg aria-hidden="true" focusable="false"
+                                <button class="header-hamburger" type="button" aria-label="Menu" aria-expanded="false" aria-controls="site-navigation"><svg aria-hidden="true" focusable="false"
                                         data-prefix="fas" data-icon="bars"
                                         class="svg-inline--fa fa-bars header-hamburger-bars" role="img"
                                         xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512">
                                         <path fill="currentColor"
                                             d="M0 96C0 78.33 14.33 64 32 64H416C433.7 64 448 78.33 448 96C448 113.7 433.7 128 416 128H32C14.33 128 0 113.7 0 96zM0 256C0 238.3 14.33 224 32 224H416C433.7 224 448 238.3 448 256C448 273.7 433.7 288 416 288H32C14.33 288 0 273.7 0 256zM416 448H32C14.33 448 0 433.7 0 416C0 398.3 14.33 384 32 384H416C433.7 384 448 398.3 448 416C448 433.7 433.7 448 416 448z">
                                         </path>
-                                    </svg></div>
-                                <!-- <img src="./photos/tau.svg" class="header-logo" style="height: 110px;" width="110px"> -->
+                                    </svg></button>
                                 <div class="header-brand">ARISE <span class="header-brand-lab">Lab</span></div>
-                                <div class="header-options">
+                                <div class="header-options" id="site-navigation" role="navigation" aria-label="Main navigation">
                                     <nobr class="header-option header-option-seperator"><a
                                             href="index.html"><span>Home</span></a></nobr>
                                     <nobr class="header-option header-option-seperator"><a
@@ -761,23 +778,23 @@
                                 </ol>
                                 <div class="carousel-inner">
                                         <div class="carousel-item active"><img class="d-block w-100 galStyle"
-                                            src="photos/gallery/team1.jpg" alt="Gallery image 1" style="height: 480px; object-fit: contain; background-color: #fff;"></div>
+                                            src="photos/gallery/team1.jpg" alt="Lab member giving a conference presentation" decoding="async" fetchpriority="high"></div>
                                         <div class="carousel-item"><img class="d-block w-100 galStyle"
-                                            src="photos/gallery/team2.jpg" alt="Gallery image 2" style="height: 480px; object-fit: contain; background-color: #fff;"></div>
+                                            src="photos/gallery/team2.jpg" alt="Two lab members at IEEE ICNSC 2022" decoding="async"></div>
                                         <div class="carousel-item"><img class="d-block w-100 galStyle"
-                                            src="photos/gallery/team3.jpg" alt="Gallery image 3" style="height: 480px; object-fit: contain; background-color: #fff;"></div>
+                                            src="photos/gallery/team3.jpg" alt="Attendees discussing a poster at VALSE" loading="lazy" decoding="async"></div>
                                         <div class="carousel-item"><img class="d-block w-100 galStyle"
-                                            src="photos/gallery/team4.jpg" alt="Gallery image 4" style="height: 480px; object-fit: contain; background-color: #fff;"></div>
+                                            src="photos/gallery/team4.jpg" alt="Lab members presenting posters at VALSE" loading="lazy" decoding="async"></div>
                                         <div class="carousel-item"><img class="d-block w-100 galStyle"
-                                            src="photos/gallery/team5.jpg" alt="Gallery image 5" style="height: 480px; object-fit: contain; background-color: #fff;"></div>
+                                            src="photos/gallery/team5.jpg" alt="Two lab members at VALSE 2026" loading="lazy" decoding="async"></div>
                                         <div class="carousel-item"><img class="d-block w-100 galStyle"
-                                            src="photos/gallery/team6.jpg" alt="Gallery image 6" style="height: 480px; object-fit: contain; background-color: #fff;"></div>
+                                            src="photos/gallery/team6.jpg" alt="Attendees viewing research posters" loading="lazy" decoding="async"></div>
+                                        <div class="carousel-item"><img class="d-block w-100 galStyle gallery-crop-upper"
+                                            src="photos/gallery/CVPR-1.jpg" alt="Attendees discussing a research poster at CVPR" loading="lazy" decoding="async"></div>
                                         <div class="carousel-item"><img class="d-block w-100 galStyle"
-                                            src="photos/gallery/CVPR-1.jpg" alt="Gallery image 7" style="height: 480px; object-fit: contain; background-color: #fff;"></div>
-                                        <div class="carousel-item"><img class="d-block w-100 galStyle"
-                                            src="photos/gallery/CVPR-2.jpg" alt="Gallery image 8" style="height: 480px; object-fit: contain; background-color: #fff;"></div>
-                                        <div class="carousel-item"><img class="d-block w-100 galStyle"
-                                            src="photos/gallery/PRCV-1.jpg" alt="Gallery image 9" style="height: 480px; object-fit: contain; background-color: #fff;"></div>
+                                            src="photos/gallery/CVPR-2.jpg" alt="Lab members beside the CVPR sign" loading="lazy" decoding="async"></div>
+                                        <div class="carousel-item"><img class="d-block w-100 galStyle gallery-crop-upper"
+                                            src="photos/gallery/PRCV-1.jpg" alt="Two attendees talking at PRCV" loading="lazy" decoding="async"></div>
                                 </div>
                                 <a class="carousel-control-prev" href="#carouselExampleIndicators" role="button" data-slide="prev">
                                     <span class="carousel-control-prev-icon" aria-hidden="true"></span>
@@ -804,6 +821,12 @@
     <script src="javascript/popper.min.js"></script>
     <script src="javascript/bootstrap.min.js"></script>
     <script src="javascript/tags.js"></script>
+    <script>
+    $('#carouselExampleIndicators').on('slide.bs.carousel', function (event) {
+        var image = event.relatedTarget.querySelector('img[loading="lazy"]');
+        if (image) image.loading = 'eager';
+    });
+    </script>
     <script>
     (function () {
         var p = location.pathname.split('/').pop() || 'index.html';

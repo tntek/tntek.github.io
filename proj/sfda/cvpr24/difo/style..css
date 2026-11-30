@@ -1,12 +1,12 @@
 .container {
     text-align: center;
     padding-top: 80px;
-    max-width: 1100px; /* 容器的最大宽度，确保在较小屏幕上的适应性 */
-    margin: 0 auto; /* 水平居中对齐 */
-    margin-top: 20px; /* 顶部外边距 */
-    padding-left: 20px; /* 左内边距 */
-    padding-right: 20px; /* 右内边距 */
-    text-align: left; /* 文本左对齐 */
+    max-width: 1100px;
+    margin: 0 auto;
+    margin-top: 20px;
+    padding-left: 20px;
+    padding-right: 20px;
+    text-align: left;
     font-size: 25px;
 }
 
@@ -20,30 +20,28 @@
 }
 
 .container .nav {
-    width: 1000px;
+    width: min(100%, 1000px);
     margin: 0 auto;
     margin-top: 20px;
-    /* display: flex; /* 确保已经定义flex布局 */
-    /* justify-content: space-between; */
 }
 
 .container .nav a {
     color: black;
     font-size: 20px;
-    margin-left: 10px; /* 为链接添加左边距 */
-    margin-right: 10px; /* 为链接添加右边距 */
+    margin-left: 10px;
+    margin-right: 10px;
 }
 
 .container .nav a:first-child {
-    margin-left: 0; /* 第一个链接的左边距设置为0 */
+    margin-left: 0;
 }
 
 .container .nav a:last-child {
-    margin-right: 0; /* 最后一个链接的右边距设置为0 */
+    margin-right: 0;
 }
 
 .container .jieshao {
-    width: 700px;
+    width: min(100%, 700px);
     margin: 0 auto;
     margin-top: 20px;
     display: flex;
@@ -79,12 +77,12 @@
     box-shadow: 0px 1px 10px gray;
 }
 .container .Abstract {
-    max-width: 1100px; /* 容器的最大宽度风险，确保在较小屏幕上的适应性 */
-    margin: 0 auto; /* 水平居中对齐 */
-    margin-top: 20px; /* 顶部外边距 */
-    padding-left: 20px; /* 左内边距 */
-    padding-right: 20px; /* 右内边距 */
-    text-align: left; /* 文本左对齐 */
+    max-width: 1100px;
+    margin: 0 auto;
+    margin-top: 20px;
+    padding-left: 20px;
+    padding-right: 20px;
+    text-align: left;
     font-size: 25px;
 }
 
@@ -92,40 +90,36 @@
     font-size: 20px;
     text-align: justify;
     hyphens: auto;
-    /* 你可以移除width: 100%;因为<p>标签本身就是块级元素，会自动占满容器的宽度 */
 }
-/* 标题样式 */
 .title {
-    text-align: center; /* 标题居中对齐 */
-    font-size: 25px; /* 标题文字大小 */
-    margin-top: 10px; /* 顶部外边距 */
-    margin-bottom: 20px; /* 标题底部外边距 */
+    text-align: center;
+    font-size: 25px;
+    margin-top: 10px;
+    margin-bottom: 20px;
 }
 
-/* 图片容器样式 */
 .image-container {
-    text-align: center; /* 使图片居中对齐 */
-    margin-top: 20px; /* 图片顶部外边距 */
+    text-align: center;
+    margin-top: 20px;
 }
 
 .image-container img {
-    max-width: 1400px; /* 设置图片的最大宽度 */
-    width: 100%; /* 确保图片宽度不会超过其容器 */
-    height: auto; /* 高度自动调整，维持宽高比 */
+    max-width: 1400px;
+    width: 100%;
+    height: auto;
 }
 
-/* 图片描述样式 */
 .image-description {
-    margin-top: 10px; /* 描述顶部外边距 */
-    font-size: 16px; /* 描述文字大小 */
-    color: #333; /* 描述文字颜色 */
+    margin-top: 10px;
+    font-size: 16px;
+    color: #333;
 }
 
 
 
 
 .container .citation {
-    width: 1350px;
+    width: 100%;
     margin: 0 auto;
     margin-top: 50px;
     text-align: left;
@@ -149,7 +143,32 @@
     font-weight: 200;
 }
 
+.video-container iframe {
+    display: block;
+    width: 100%;
+    max-width: 800px;
+    height: auto;
+    aspect-ratio: 16 / 9;
+    margin: 0 auto;
+    border: 0;
+}
+
+.container .citation { overflow-wrap: anywhere; }
+
 @media screen and (max-width: 768px) {
+    .container {
+        padding: 18px 16px 32px;
+    }
+
+    .container .Abstract {
+        padding-inline: 0;
+    }
+
+    .container .Abstract p {
+        font-size: 1rem;
+        text-align: left;
+    }
+
     .container h2 {
         font-size: 25px;
         color: rgb(30, 108, 147);

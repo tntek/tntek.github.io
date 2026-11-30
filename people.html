@@ -69,10 +69,6 @@
         .svg-inline--fa.fa-fw {
             width: var(--fa-fw-width, 1.25em);
         }
-            /* font-size: 2em;
-            line-height: 0.03125em;
-            vertical-align: -0.1875em;
-        } */
 
         .fa-fw {
             text-align: center;
@@ -667,12 +663,9 @@
             color: var(--fa-inverse, #fff);
         }
     </style>
-    <!-- <link rel="icon" href="photos/tau.ico"> -->
     <meta name="viewport" content="width=device-width,initial-scale=1">
     <meta name="theme-color" content="#000000">
     <meta name="description" content="Xiaoxiao&#39;s Lab Web site created using create-react-app">
-    <!-- <link rel="apple-touch-icon" href="https://tea.ece.ubc.ca/logo192.png"> -->
-    <!-- <link rel="manifest" href="https://tea.ece.ubc.ca/manifest.json"> -->
     <link rel="stylesheet" href="./css/bootstrap.min.css">
     <link rel="stylesheet" href="./css/font-awesome.min.css">
     <link rel="stylesheet" href="./css/code.css">
@@ -701,17 +694,16 @@
                     <div class="header">
                         <div class="header-container">
                             <div class="header-parent">
-                                <div class="header-hamburger"><svg aria-hidden="true" focusable="false"
+                                <button class="header-hamburger" type="button" aria-label="Menu" aria-expanded="false" aria-controls="site-navigation"><svg aria-hidden="true" focusable="false"
                                         data-prefix="fas" data-icon="bars"
                                         class="svg-inline--fa fa-bars header-hamburger-bars" role="img"
                                         xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512">
                                         <path fill="currentColor"
                                             d="M0 96C0 78.33 14.33 64 32 64H416C433.7 64 448 78.33 448 96C448 113.7 433.7 128 416 128H32C14.33 128 0 113.7 0 96zM0 256C0 238.3 14.33 224 32 224H416C433.7 224 448 238.3 448 256C448 273.7 433.7 288 416 288H32C14.33 288 0 273.7 0 256zM416 448H32C14.33 448 0 433.7 0 416C0 398.3 14.33 384 32 384H416C433.7 384 448 398.3 448 416C448 433.7 433.7 448 416 448z">
                                         </path>
-                                    </svg></div>
-                                <!-- <img src="./photos/tau.svg" class="header-logo" style="height: 110px;" width="110px"> -->
+                                    </svg></button>
                                 <div class="header-brand">ARISE <span class="header-brand-lab">Lab</span></div>
-                                <div class="header-options">
+                                <div class="header-options" id="site-navigation" role="navigation" aria-label="Main navigation">
                                     <nobr class="header-option header-option-seperator"><a
                                             href="index.html"><span>Home</span></a></nobr>
                                     <nobr class="header-option header-option-seperator"><a
@@ -754,7 +746,7 @@
                             <div class="row">
                                 <div class="col-md-2 item-content">
                                     <div class="row justify-content-center item-content">
-                                        <img src="photos/avatar/teacher1.png" alt="" class="rounded-circle">
+                                        <img src="photos/avatar/teacher1.png" loading="lazy" decoding="async" alt="" class="rounded-circle">
                                     </div>
                                     <div class="row justify-content-center item-content">
                                         <p class="text-center">
@@ -766,7 +758,7 @@
 
                                 <div class="col-md-2 item-content">
                                     <div class="row justify-content-center item-content">
-                                        <img src="photos/avatar/boy1.jpg" alt="" class="rounded-circle">
+                                        <img src="photos/avatar/boy1.jpg" loading="lazy" decoding="async" alt="" class="rounded-circle">
                                     </div>
                                     <div class="row justify-content-center item-content">
                                         <p>
@@ -778,7 +770,7 @@
 
                                 <div class="col-md-2 item-content">
                                     <div class="row justify-content-center item-content">
-                                        <img src="photos/avatar/boy2.jpg" alt="" class="rounded-circle">
+                                        <img src="photos/avatar/boy2.jpg" loading="lazy" decoding="async" alt="" class="rounded-circle">
                                     </div>
                                     <div class="row justify-content-center item-content">
                                         <p>
@@ -790,7 +782,7 @@
 
                                 <div class="col-md-2 item-content">
                                     <div class="row justify-content-center item-content">
-                                        <img src="photos/avatar/girl1.jpg" alt="" class="rounded-circle">
+                                        <img src="photos/avatar/girl1.jpg" loading="lazy" decoding="async" alt="" class="rounded-circle">
                                     </div>
                                     <div class="row justify-content-center item-content">
                                         <p>
@@ -802,7 +794,7 @@
 
                                 <div class="col-md-2 item-content">
                                     <div class="row justify-content-center item-content">
-                                        <img src="photos/avatar/boy12.jpg" alt="" class="rounded-circle">
+                                        <img src="photos/avatar/boy12.jpg" loading="lazy" decoding="async" alt="" class="rounded-circle">
                                     </div>
                                     <div class="row justify-content-center item-content">
                                         <p>
@@ -816,7 +808,7 @@
                             <div class="row">
                                 <div class="col-md-2 item-content">
                                     <div class="row justify-content-center item-content">
-                                        <img src="photos/avatar/boy4.jpg" alt="" class="rounded-circle">
+                                        <img src="photos/avatar/boy4.jpg" loading="lazy" decoding="async" alt="" class="rounded-circle">
                                     </div>
                                     <div class="row justify-content-center item-content">
                                         <p>
@@ -828,7 +820,7 @@
 
                                 <div class="col-md-2 item-content">
                                     <div class="row justify-content-center item-content">
-                                        <img src="photos/avatar/boy5.jpg" alt="" class="rounded-circle">
+                                        <img src="photos/avatar/boy5.jpg" loading="lazy" decoding="async" alt="" class="rounded-circle">
                                     </div>
                                     <div class="row justify-content-center item-content">
                                         <p>
@@ -840,7 +832,7 @@
 
                                 <div class="col-md-2 item-content">
                                     <div class="row justify-content-center item-content">
-                                        <img src="photos/avatar/boy6.jpg" alt="" class="rounded-circle">
+                                        <img src="photos/avatar/boy6.jpg" loading="lazy" decoding="async" alt="" class="rounded-circle">
                                     </div>
                                     <div class="row justify-content-center item-content">
                                         <p>
@@ -852,7 +844,7 @@
 
                                 <div class="col-md-2 item-content">
                                     <div class="row justify-content-center item-content">
-                                        <img src="photos/avatar/boy7.png" alt="" class="rounded-circle">
+                                        <img src="photos/avatar/boy7.png" loading="lazy" decoding="async" alt="" class="rounded-circle">
                                     </div>
                                     <div class="row justify-content-center item-content">
                                         <p>
@@ -864,7 +856,7 @@
 
                                 <div class="col-md-2 item-content">
                                     <div class="row justify-content-center item-content">
-                                        <img src="photos/avatar/girl2.jpg" alt="" class="rounded-circle">
+                                        <img src="photos/avatar/girl2.jpg" loading="lazy" decoding="async" alt="" class="rounded-circle">
                                     </div>
                                     <div class="row justify-content-center item-content">
                                         <p>
@@ -878,7 +870,7 @@
                             <div class="row">
                                 <div class="col-md-2 item-content">
                                     <div class="row justify-content-center item-content">
-                                        <img src="photos/avatar/boy11.jpg" alt="" class="rounded-circle">
+                                        <img src="photos/avatar/boy11.jpg" loading="lazy" decoding="async" alt="" class="rounded-circle">
                                     </div>
                                     <div class="row justify-content-center item-content">
                                         <p>
@@ -890,7 +882,7 @@
 
                                 <div class="col-md-2 item-content">
                                     <div class="row justify-content-center item-content">
-                                        <img src="photos/avatar/boy8.jpg" alt="" class="rounded-circle">
+                                        <img src="photos/avatar/boy8.jpg" loading="lazy" decoding="async" alt="" class="rounded-circle">
                                     </div>
                                     <div class="row justify-content-center item-content">
                                         <p>
@@ -902,7 +894,7 @@
 
                                 <div class="col-md-2 item-content">
                                     <div class="row justify-content-center item-content">
-                                        <img src="photos/avatar/boy10.jpg" alt="" class="rounded-circle">
+                                        <img src="photos/avatar/boy10.jpg" loading="lazy" decoding="async" alt="" class="rounded-circle">
                                     </div>
                                     <div class="row justify-content-center item-content">
                                         <p>
@@ -914,7 +906,7 @@
 
                                 <div class="col-md-2 item-content">
                                     <div class="row justify-content-center item-content">
-                                        <img src="photos/avatar/girl3.jpg" alt="" class="rounded-circle">
+                                        <img src="photos/avatar/girl3.jpg" loading="lazy" decoding="async" alt="" class="rounded-circle">
                                     </div>
                                     <div class="row justify-content-center item-content">
                                         <p>
@@ -926,7 +918,10 @@
 
                                 <div class="col-md-2 item-content">
                                     <div class="row justify-content-center item-content">
-                                        <img src="photos/avatar/boy9.png" alt="" class="rounded-circle">
+                                        <picture>
+                                            <source media="(max-width: 970px)" srcset="photos/avatar/boy9.jpg">
+                                            <img src="photos/avatar/boy9.png" loading="lazy" decoding="async" alt="" class="rounded-circle">
+                                        </picture>
                                     </div>
                                     <div class="row justify-content-center item-content">
                                         <p>

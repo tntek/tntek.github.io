@@ -69,10 +69,6 @@
         .svg-inline--fa.fa-fw {
             width: var(--fa-fw-width, 1.25em);
         }
-            /* font-size: 2em;
-            line-height: 0.03125em;
-            vertical-align: -0.1875em;
-        } */
 
         .fa-fw {
             text-align: center;
@@ -667,12 +663,9 @@
             color: var(--fa-inverse, #fff);
         }
     </style>
-    <!-- <link rel="icon" href="photos/tau.ico"> -->
     <meta name="viewport" content="width=device-width,initial-scale=1">
     <meta name="theme-color" content="#000000">
     <meta name="description" content="Xiaoxiao&#39;s Lab Web site created using create-react-app">
-    <!-- <link rel="apple-touch-icon" href="https://tea.ece.ubc.ca/logo192.png"> -->
-    <!-- <link rel="manifest" href="https://tea.ece.ubc.ca/manifest.json"> -->
     <link rel="stylesheet" href="./css/bootstrap.min.css">
     <link rel="stylesheet" href="./css/font-awesome.min.css">
     <link rel="stylesheet" href="./css/code.css">
@@ -701,17 +694,16 @@
                     <div class="header">
                         <div class="header-container">
                             <div class="header-parent">
-                                <div class="header-hamburger"><svg aria-hidden="true" focusable="false"
+                                <button class="header-hamburger" type="button" aria-label="Menu" aria-expanded="false" aria-controls="site-navigation"><svg aria-hidden="true" focusable="false"
                                         data-prefix="fas" data-icon="bars"
                                         class="svg-inline--fa fa-bars header-hamburger-bars" role="img"
                                         xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512">
                                         <path fill="currentColor"
                                             d="M0 96C0 78.33 14.33 64 32 64H416C433.7 64 448 78.33 448 96C448 113.7 433.7 128 416 128H32C14.33 128 0 113.7 0 96zM0 256C0 238.3 14.33 224 32 224H416C433.7 224 448 238.3 448 256C448 273.7 433.7 288 416 288H32C14.33 288 0 273.7 0 256zM416 448H32C14.33 448 0 433.7 0 416C0 398.3 14.33 384 32 384H416C433.7 384 448 398.3 448 416C448 433.7 433.7 448 416 448z">
                                         </path>
-                                    </svg></div>
-                                <!-- <img src="./photos/tau.svg" class="header-logo" style="height: 110px;" width="110px"> -->
+                                    </svg></button>
                                 <div class="header-brand">ARISE <span class="header-brand-lab">Lab</span></div>
-                                <div class="header-options">
+                                <div class="header-options" id="site-navigation" role="navigation" aria-label="Main navigation">
                                     <nobr class="header-option header-option-seperator"><a
                                             href="index.html"><span>Home</span></a></nobr>
                                     <nobr class="header-option header-option-seperator"><a
@@ -764,8 +756,139 @@
                             </div>
                         </div>
                     </div>
- </div>
-</div>
+<div class="news-container screen-container" id="news">
+                        <div class="news-parent">
+                            <div class="heading-container">
+                                <div class="screen-heading"><span>News</span></div>
+                                <div></div>
+                                <div class="heading-seperator">
+                                    <div class="seperator-line">
+                                        <div class="seperator-blob">
+                                            <div></div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            <ul>
+                                <li class="news">[<strong>TOP</strong>-08/2026] We got a <a
+                                        href="">paper</a>
+                                    accepted by <strong><i>International Journal of Computer Vision</i></strong> (IJCV, IF=10.3)</li>
+                                <li class="news">[<strong>TOP</strong>-11/2025] We got a <a
+                                        href="">papers</a> 
+                                    accepted by <strong><i>AAAI 2026</i></strong> (Oral, Top 4.3%)</li>                                
+                                <li class="news">[<strong>TOP</strong>-01/2025] We got a <a
+                                        href="">paper</a> 
+                                    accepted by <strong><i>ICLR 2025</i></strong> (Oral, Top 1.8%)</li>
+                                <li class="news">[<strong>TOP</strong>-09/2023] We got a <a
+                                        href="https://doi.org/10.1007/s11263-023-01892-w">paper</a>
+                                    accepted by <strong><i>International Journal of Computer Vision</i></strong> (IJCV, IF=19.6)</li>
+                                <li class="news">[08/2026] We got a <a
+                                        href=""><strong><i>Best Paper Award</i></strong></a> 
+                                    at <strong><i>IEEE RCAR 2026</i></strong> Congratulation!</li> 
+                                <li class="news">[08/2026] We got a <a
+                                        href="">paper</a> 
+                                    accepted by <strong><i>Fuzzy Sets and Systems</i></strong>(FSS)</li>
+                                <li class="news">[07/2026] We got two <a
+                                        href="">papers</a> 
+                                    accepted by <strong><i>ACM-MM 2026</i></strong></li>
+                                <li class="news">[04/2026] We got a <a
+                                        href="">papers</a> 
+                                    accepted by <strong><i>Pattern Recognition</i></strong> (PR, IF=7.6)</li>
+                                <li class="news">[01/2026] We got two <a
+                                        href="">papers</a> 
+                                    accepted by <strong><i>ICLR 2026</i></strong></li>
+                                <li class="news">[12/2025] We got a <a
+                                        href="">papers</a> 
+                                    accepted by <strong><i>Pattern Recognition</i></strong> (PR, IF=7.6)</li>
+                                <li class="news">[11/2025] We got a <a
+                                        href="">papers</a> 
+                                    accepted by <strong><i>IEEE Transaction on Multimedia</i></strong> (IEEE-TMM, IF=9.7)</li>
+                                <li class="news">[09/2025] We got a <a
+                                        href="">papers</a> 
+                                    accepted by <strong><i>NeurIPS 2025</i></strong></li>
+                                <li class="news">[06/2025] We got a <a
+                                        href="https://ietresearch.onlinelibrary.wiley.com/doi/full/10.1049/cit2.12228">paper</a>
+                                    accepted by
+                                    <strong><i>CAAI Transactions on Intelligence Technology</i></strong> (CAAI-TIT, IF=7.3)</li>
+                                <li class="news">[05/2025] <strong>Wenxin Su </strong>was admitted to the PhD program at <strong><i>the European Molecular Biology Laboratory (EMBL).</i></strong> Congratulation!</li> 
+                                <li class="news">[02/2025] We got two <a
+                                        href="">papers</a> 
+                                    accepted by <strong><i>CVPR 2025</i></strong></li>
+                                <li class="news">[12/2024] We got a <a
+                                        href="">paper</a>
+                                    accepted by <strong><i>AAAI 2025</i></strong></li>
+                                <li class="news">[11/2024] We got a <a
+                                        href="https://doi.org/10.1016/j.media.2024.103412">paper</a>
+                                    accepted by <strong><i>Medical Image Analysis</i></strong> (MedIA, IF=10.7)</li>
+                                <li class="news">[11/2024] We got a <a
+                                        href="https://ieeexplore.ieee.org/document/10758825">paper</a>
+                                    accepted by <strong><i>IEEE Transactions on Circuits and Systems for Video Technology</i></strong> (IEEE-TCSVT, IF=5.2)</li>
+                                <li class="news">[10/2024] We got a <a
+                                        href="https://ieeexplore.ieee.org/abstract/document/10736009">paper</a>
+                                    accepted by <strong><i>IEEE Transactions on Circuits and Systems I: Regular Papers</i></strong> (IEEE-TCSI, IF=5.2)</li>
+                                <li class="news">[10/2024] We got a <a
+                                        href="https://www.mdpi.com/2079-9292/13/21/4284">paper</a>
+                                    accepted by <strong><i>Electronics</i></strong> (IF=2.6)</li>
+                                <li class="news">[10/2024] <strong>Jianxin Gao</strong> got postgraduate recommendation to <strong>Peking Union Medical College, Tsinghua University</strong>. Congratulation!
+                                </li>
+                                <li class="news">[09/2024] We got a <a
+                                        href="">paper</a>
+                                    accepted by <strong><i>NeurIPS 2024</i></strong></li>
+                                <li class="news">[08/2024] We got a <a
+                                        href="">research project (General Program)</a>
+                                    funded by  
+                                    <strong><i>NSFC</i></strong></li>
+                                <li class="news">[08/2024] We got a <a
+                                        href="https://ieeexplore.ieee.org/document/10642997">paper</a>
+                                    accepted by
+                                    <strong><i>IEEE Transactions on Intelligent Transportation Systems</i></strong> (IEEE-TITS, IF=7.9)</li>
+                                <li class="news">[07/2024] We got a <a
+                                        href="">paper</a>
+                                    accepted by
+                                    <strong><i>ACM-MM 2024</i></strong></li>
+                                <li class="news">[03/2024] <strong>Wenxin Su</strong> got the <strong>Frist Prize Scholarship at USST</strong> (Top 5%). Congratulation!
+                                </li>
+                                <li class="news">[02/2024] We got a <a
+                                        href="">paper</a>
+                                    accepted by
+                                    <strong><i>CVPR 2024</i></strong></li>
+                                <li class="news">[01/2024] We got a <a
+                                        href="https://doi.org/10.1016/j.eswa.2024.123221">paper</a>
+                                    accepted by
+                                    <strong><i>Expert Systems with Applications</i></strong> (ESWA, IF=8.5)</li>
+                                <li class="news">[11/2023] We got a <a
+                                        href="">research project (General Program)</a> funded by 
+                                    <strong><i> SAST funding</i></strong></li>
+                                <li class="news">[10/2023] We got a <a
+                                        href="https://doi.org/10.1108/RIA-07-2023-0086">paper</a>
+                                    accepted by
+                                    <strong><i>Robotic Intelligence and Automation</i></strong> (RIA, IF=2.373)</li>
+                                <li class="news">[09/2023] <strong>Wenxin Su</strong> got the <strong>National Scholarship for Postgraduate Excellence 2023</strong> (Top 1%). Congratulation!
+                                </li>
+                                
+                                <li class="news">[09/2023] We got a <a
+                                        href="https://doi.org/10.1109/TMM.2023.3321421">paper</a>
+                                    accepted by
+                                    <strong><i>IEEE Transaction on Multimedia</i></strong> (IEEE-TMM, IF=7.3)</li>
+                                <li class="news">[09/2023] We got a <a
+                                        href="https://doi.org/10.1016/j.patcog.2023.109974">paper</a>
+                                    accepted by
+                                    <strong><i>Pattern Recognition</i></strong> (PR, IF=8.0)</li>
+                                <li class="news">[05/2023] We got a <a
+                                        href="https://doi.org/10.1109/ICRA48891.2023.10161294">paper</a> 
+                                    accepted by <strong><i>ICRA 2023</i></strong></li>
+                                <li class="news">[12/2022] We got a <a
+                                        href="https://ieeexplore.ieee.org/abstract/document/10004109">paper</a> 
+                                    accepted by <strong><i>ICNSC 2022</i></strong>, and the paper was nominated for Best Paper.</li>
+                                <li class="news">[09/2022] <strong>Yan Zou</strong> got the <strong>National Scholarship for Postgraduate Excellence 2022</strong> (Top 1%). Congratulation!
+                                </li>
+                                <li class="news">[08/2022] We got a <a 
+                                        href="https://www.sciencedirect.com/science/article/abs/pii/S0893608022001897">paper</a>
+                                    accepted by <strong><i>Neural Networks</i></strong> (NN, IF=9.657)</li>
+                                <li class="news">[08/2022] The ARISE Lab website is officially running.</li>
+                            </ul>
+                        </div>
+                    </div>
 <div class="footer-container">
                             <div class="footer-parent"><img
                                     src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAB4AAAAB+CAMAAADyQ/wTAAAAolBMVEUAAAD///////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////8ELnaCAAAANXRSTlMA9CPeCPsE2McMwa7SF6GF6PIzE/jjdlzMuj0uKB9B72w4l4wQtBpoTkbsp2JKepJXnH9xUgP+CQ8AAAxTSURBVHja7N3bTpNBFIDR3QqC+BMxBq1GRJRQSBuO2e//akAIGQ6lBMLscLHWA8ztl5nMzI7DAADK5edxAADFMrcuPgUAUCqvrO8FAFApr41mOwEA1MkbH6YBAJTJWxvOoQGgTDYnBwEAlMg7tqfuQwNAibxn/SgAgP7yvtHMvxwA0F8+tHu+HwBAX/nYcLoSAEBPucjGnwAAOsqFVs9+BwDQTT7h6xevggGgm3zS2l+vggGgk1xiOP0YAEAHudRPH3MAQA+53OrMjAYAeHv5nNE/F6IBoCzAze5/31MCQFmAm63zbwEAFAW42f4uwQBQFuBmMCwYAOoC3EzmEgwAZQFuJlNzkgCgLMDNYBcMAHUBbiY/JBgAygLcTOYOogGgLMDN2nwzAOhrpdkZL7L365HxIpttIRuo9yNfZzjeDwBe7JK9+8xWFAiiAKyAgOQgAiIoIiIKCGLvf2vTOjNncjz6HuF+Oyj/XIvuruLvuAfrIXcfWv2jRP5MEr8Q2J8xFz9gf0YRv0jlT/SPKvdhZd3Z3B1PYRnejzoSwISwSwyoBAD4VcaGVGBRR6peUlftThIpxXyYfUS6YPYwNSlDvNOo3ZKqaQE5LSSgFalI5i4EMCGsjggGgLGjiaSu1+vV7XZrq6pKaGzJPiVQmylFBoEWsqEVKbQymZZIK81oxbTwORL5HQKYMnfWBABgDGjQ2qrKBIEVRVGx3S53u10qSdLpdLrn7IKMES2c1i9Ikrzb6dttHUVxEISqilB+eQBTiyaaAAAM0p5h4rJ027a6h22aeorimOY4o/avmaagKGlKE7lq27KMGXwqfVEAUwu/xMNgAOg7zrbvt4rjqCi2SaL5vuc4xmYz7cgJbU/RQ+XNxnEkX06SojjGFsPYNrrjz8gTSNjTAAD9E4brKHKzLEkusux7nnM6EXit08nzUrlJqsyN4nDsW/bIUwhVOAEA6DB+btPEDeK6ru4vfURBMIzTUK5I9dHUNBxBuL+Gqo/BOjzMx/dCmTyJoccTAIBO4dUwjm/u9nrVtFTyDINARxms5GuXa+FGsTqaMRPkaUw5H9//FwDoEp7bqweGyY9FpWuaogisY5o4xO2Vqcmyiq/p1TFnQnXYbTF5Jr8Y+xd9AHhznM1Y8e3Wtsku9T0HXe5wmI7o7/TWvVnMIMOFPJeA4RwA8Gq00bUP6zxv26bxRUVwThsCQ3ZyBM9vqjYPDntuOLeoybMttHICAPBs/JwJorLIqkRLRcEhME6CmCZVVsbBAF7fkOebidlojtAB4JU4zrZXqyy7XHzfUxxjgfNceJiZhiL6l8pdhfv+HhOTb+BONAC8M54L13FUu5Uuy4qCORjwpyhW5F3l5ta6f0FMXsRM3f79GADwTnhurlql2+qNLImCg3GP8K9OjpieddoRz/tzRkxeh62wqgEAfo2zwyAub1WlaZ4wxedleILZYurJSXuLg0P3m0DySptz3Z+/IgDwJnieCcr6qp9lyRMMTKKCl5gainTWs5LpcgiRFxOqYAIAI8dzByaI8rZqNOm+JBfNLryN2XQjaXqWB2EX+2HycqZcdLFwAHg9bh0fs2Wj+ZLimATgvZisdL5kx45d1CJvgb1YXf4KAABPNLeZ9SrPqovsG4aJZhe6Y2Ya4rlyV+uOzNUibyTNsC8JYNBCKy+yZCdLnoG5VNBpG0/etbWlTv5RXwOYkFOTYz4HwLDsbSaw3ExvUoU94e0Q9IppKGfdtRibn/yl/gYwJeqrCQD0HnewVkWrN2dRweoD6DlDkZMsD7jJn/U6gAkxJXyKBugnbn9grFt2bVJFcDa4UgVDMj0J0iVbhfvfdsM9D2BqqtUdOf8GgL9gB1adLS+NpGABAgzcVJGT9hj8KoX7H8AU25TIYIAO43lbDVe3ZdKIHos7VTAqM0NJE9dS55PvDSKAKfaK42CAzuHUYHXcLi9yyiJ1Ydw2nnZ1Y3XylaEEMCGmeO3Ym2iAkeLmNhMV2935PhvSxMNdgM82gqQto8/N8HAC+E5aYm0hwHuZH9arsrjqsiRgIjPAr82E87WODwMLYEI20rLTs7IBhobn5oe43iZa6gkOghfg75vh3Taa8wMKYGrmZxa+RQO8FmczVlQvr2ffW2DxH8B/WkjNMg/mgwlgypSuWJoE8IG9+8BSEwoDKGxAKYKAjDQBG8WCjH3/W4uYepI5SSaZJD653ybuee1/f4PyFK/2x0XVN2We7gJvwgmN4ypRHiTAVyPtOGZUJfBmx7tuHfiHSnMYEAn8De/k4ljHg4cIcEPL1uxFA38iGa9mR6voc7wL/AMb0zgG6UME+HLpeYta6gB4jby5zrw8LvqmM+R8F/jHpnLl10kufIAbsjWjwcAvyKV1MNsdCk1lagbwfzma5a9L4QN8tQl9lwNh4CVKniYfnhF5zobzXeB+jJxwMXNLRewAN8LFuewA+KSMJ1vftorQ4zozcL/UYhfEgge4mYhdzBK9A7RYNy+T+d5vplU5U+5VAWKYypY/SbsCB/imn50HHaBtlMF8vX+2rSjkD0BATNMo28aKyAG+XHpyNItZCKMNuvlAmuz9zApVecr5LiC8jWrM5gNF2ADfhItt0gEeVC65q/0pO0SqcwHwYBzD3icCB/jK0ew1//jjgSj6QFpvZwujr3qbC4AH5oTWNs6FDXBjU/kTIgzB6cn82t2sivgFEGgVr/JXpbABvnpnGieXI2EIp6vn7nprZ1E/9KaMqwJaSu3bq1IRNMCNnmxt51yOhgi6qTSu9/ai0uQe2QVw1Yuys9sVNMCNoWmdxvzdgDuldFM3WNpWoaky15kBfGujCRzgRk82ZpO0A9wJ5Smdj1ezZlwVvyIA+CHBA3yjGnbNdjT+K0WP6+A5s/qh+o7uAmhLgK960zDbu1yPxj+l6GXsfnhGtJnSXQCtDPDNKKyeJ/yhhL8vl+rzKVsUmjnkeBcAAb4ZOX07iNmQxtvLB0k8354yI/KcKfeZARDgF/TMyt4zuBJvI00mwTI7GJq5oboACPBP9TZqdVpLDOzAb57uSvE6sHeGpvLpPYAbAvwqU+3g11IH+DW5NK4DP7MKTZ5eAOBrBPjVep7ZrIW5nYWXKd1BKc1XJ7uKTNkbss0M4GUE+Df1QuMYjHmohM+eJLc++8dFEfETEYBfQID/xFDVDstxycFwayl6Xpbr82l30ELV41IVgFcgwH9uZBr2diIxRro99DSe1Mtl83JX5UYVgPvQxgDfjLywsAP3iQw/LF1/Ssfnpb2L+qbsMJgZwJ1pbYA/GoaWHUwSNqUfhZ4n8WQVPNuWYfL7H4B71vYAf1oNRzu/jnWlAxEpXV2a19ujXRSh6TlsMgMQAQH+orcJredgHZdsSwug203T+fx8W+uG3jt2mAGIhgB/xzH7VbZcSSyH37N3b9tpAmEYhisjCoiITGYUGAK4QbYdQL3/WyvYlYOa1ZW0TY3B77kCzt71AzP/HZpMFD+tedsUhkHIaHQGAPiqEODfUEehNpPHLBYJSvyZJpMkcZwsOx5l42osxKwLAAOBAL9BZVPXWvDUCb7BDVHhXSZdy3Wn0+XyDAAwNAjwuwdiWyvk4eSJANdp/Q+UKsLxssNBStcldr7EpAsAw4YA/6mQmDNL8jITWPLwr3RFZFkUtXIzm5mmjfUHAPBIEOC/9RTmRNvL7erkCIVi1cM76DuqKL7jrVbtVu73hLA8fMKZIQB4UAjwB1BtUyusxfcy9XCG6Vc0UTwvLcvFYlsUhmba9hkAABDgj6Yuc0ZMo5AtP1VCJIn+SHd76LqeJIkQ4nRatW0fXNMkzF5iwR8AAAJ8W4xpxqxpOF/VaRwrdGB/b1FKlTj26rrmnDdNYxgGY+wMAAAI8P1Qw5ARsl4blrXlvKwqJwgSSul4fO+vrMcdSuk8CAJRVVXJObcsa79erwkhLAxxQggAAAH+YlRCiOu6hZSSR1FUp2ka+74vdp2bZ3nXC/xOnHZWUWcrpSy6JzQIIfh2CwCAAA+VqqqhbdvM7Bk9a9Pj0UX5/EKZX6H6FTq/5j+/qKKf+ObCMi7MHrE7oapiixAAwCsIMLyWT6/kZwAAuG8IMAAAwNsQYAAAgCFAgAEAfrRXxzQAwwAQxFr+pAPht0Q62SQMm4ABoEDAALAJGAAKBAwAm4ABoEDAALAJGAAKBAwAm4ABoEDAALAJGAAKBAwAm4ABoEDAAPDA9wMA1x2ol0oZx5MgUQAAAABJRU5ErkJggg=="
@@ -793,10 +916,11 @@
     </script>
 
     <script>
-    (function () {
+    function applyNewsTables() {
         var months = ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec'];
+        var NEWS_LIMIT = 10;
         document.querySelectorAll('.news-parent ul').forEach(function (ul) {
-            var items = ul.querySelectorAll('li.news');
+            var items = Array.prototype.slice.call(ul.querySelectorAll('li.news'), 0, NEWS_LIMIT);
             if (!items.length) return;
             var rows = [];
             items.forEach(function (li) {
@@ -820,11 +944,31 @@
                     (flag ? '<span class="news-flag">' + flag + '</span>' : '') +
                     '</th><td>' + html + '</td></tr>');
             });
-            var wrap = document.createElement('div');
-            wrap.className = 'news-scroll';
-            wrap.innerHTML = '<table class="news-table"><tbody>' + rows.join('') + '</tbody></table>';
-            ul.parentNode.replaceChild(wrap, ul);
+            var table = document.createElement('table');
+            table.className = 'news-table';
+            table.innerHTML = '<tbody>' + rows.join('') + '</tbody>';
+            ul.parentNode.replaceChild(table, ul);
         });
+    }
+    applyNewsTables();
+    (function syncHomeNews() {
+        var req = new XMLHttpRequest();
+        req.open('GET', 'news.html', true);
+        req.onreadystatechange = function () {
+            if (req.readyState !== 4 || req.status !== 200) return;
+            var doc = new DOMParser().parseFromString(req.responseText, 'text/html');
+            var srcUl = doc.querySelector('#news .news-parent ul');
+            if (!srcUl) return;
+            var parent = document.querySelector('#news .news-parent');
+            if (!parent) return;
+            var old = parent.querySelector('table.news-table');
+            if (old) parent.removeChild(old);
+            var ul = document.createElement('ul');
+            ul.innerHTML = srcUl.innerHTML;
+            parent.appendChild(ul);
+            applyNewsTables();
+        };
+        try { req.send(); } catch (e) {}
     })();
     </script>
 </body>
