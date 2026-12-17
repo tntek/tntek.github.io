@@ -1,3 +1,2 @@
-# 我的学术主页
+# Welcome to IG Lab.
 
-**My howepage:** [http://songtang.taulab.com/](https://www.taulab.cc/template/tangsong/tangsong.html)
