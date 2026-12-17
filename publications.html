@@ -710,8 +710,15 @@
         }
         .publication-list .publication-title {
             display: inline;
-            font-size: 1.04rem;
-            font-weight: 700;
+            color: #17385a;
+            font-family: "Segoe UI", system-ui, sans-serif;
+            font-size: 1.125rem;
+            font-weight: 600;
+        }
+        .publication-list .publication-title:hover,
+        .publication-list .publication-title:focus-visible {
+            text-decoration: underline;
+            text-underline-offset: 0.16em;
         }
         .publication-list .publication-autors,
         .publication-list .publication-journal,
@@ -721,6 +728,15 @@
             font-size: 1rem;
             font-style: normal;
             overflow-wrap: anywhere;
+        }
+        .publication-list .publication-autors {
+            color: #454b54;
+            font-size: 0.9375rem;
+            font-weight: 400;
+        }
+        .publication-list .publication-autors strong {
+            color: #26323f;
+            font-weight: 700;
         }
         .publication-number {
             font-family: Arial, Helvetica, sans-serif;
@@ -794,7 +810,7 @@
                                 </div>
                             </div>
                             <div class="publication-introduction">
-                                <p><b>Note</b>: * indicates the corresponding author; <strong>bold font</strong> means the member of IG Lab. Only publications from the past <strong>three years</strong> are listed here.</p>
+                                <p><b>Note.</b> An asterisk (*) marks the corresponding author. <strong>Bold author names</strong> indicate IG Lab members. Only publications from the past <strong>three years</strong> are listed here.</p>
                                 <p><a href="https://scholar.google.com/citations?user=8uhkD9QAAAAJ&amp;hl=en">Full list of
                                         publications in Google Scholar</a>.</p>
                             </div>
