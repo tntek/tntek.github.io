@@ -683,6 +683,28 @@
                 opacity: 0;
             }
         }
+        #tagsList a[title="2026grade"] { order: 3; }
+        @media (max-width: 970px) {
+            #tagsList.year-orbit {
+                display: block;
+                height: 270px;
+            }
+            #tagsList.year-orbit a {
+                position: absolute;
+                display: inline-block;
+                min-height: 0;
+                padding: 3px 6px;
+                border: 0;
+                border-radius: 50px;
+                background: aquamarine;
+                color: var(--upl-text);
+            }
+            #tagsList.year-orbit a[aria-current="true"],
+            #tagsList.year-orbit a:hover {
+                background: var(--upl-theme);
+                color: #fff;
+            }
+        }
     </style>
     <title>IG Lab — Previous Members</title>
 </head>
@@ -742,13 +764,15 @@
                         </div>
                         <div class="container">
                              <div class="row">
-                                <div id="tagsList" class="col-md-4">
+                                <div id="tagsList" class="col-md-4 year-orbit">
                                     <a title="2023grade" href="#2023grade" aria-current="true">2023</a>
                                     <a title="2024grade" href="#2024grade">2024</a>
                                     <a title="2025grade" href="#2025grade">2025</a>
+                                    <a title="2026grade" href="#2026grade">2026</a>
                                     <a class="year-repeat" title="2023grade" href="#2023grade" aria-current="true">2023</a>
                                     <a class="year-repeat" title="2024grade" href="#2024grade">2024</a>
                                     <a class="year-repeat" title="2025grade" href="#2025grade">2025</a>
+                                    <a class="year-repeat" title="2026grade" href="#2026grade">2026</a>
                                 </div>
                                 <div class="col-md-8">
 <div class="graduated_s" id="2023grade">
@@ -790,6 +814,22 @@
                                         </li>
                                     </ul>
                                 </div>
+                                <div class="graduated_s" id="2026grade" style="display: none;">
+                                    <ul>
+                                        <li>
+                                            <strong>Yang Zhang</strong> (B.S. student)
+                                        </li>
+                                        <li>
+                                            <strong><a href="https://yunxiangbai0.github.io/YunxiangBai.github.io/">Yunxiang Bai</a></strong> (2026 M.S.graduated), USST
+                                        </li>
+                                        <li>
+                                            <strong><a href="https://abigcity.github.io/zuchunxiao.github.io/">Chunxiao Zu</a></strong> (2026 M.S.graduated), USST
+                                        </li>
+                                        <li>
+                                            <strong><a href="https://yangkoizheng.github.io/">Jiuzheng Yang</a></strong> (2026 M.S.graduated), USST
+                                        </li>
+                                    </ul>
+                                </div>
                             </div></div>
                         </div>
 
@@ -811,6 +851,15 @@
     <script src="javascript/tags.js"></script>
     <script>
 (function(){
+  staticYearLinks = { matches: false };
+  var updateCloud = update;
+  update = function () {
+    if (!active && Math.abs(lasta) < 0.18 && Math.abs(lastb) < 0.12) {
+      lasta = lasta < 0 ? -0.18 : 0.18;
+      lastb = lastb < 0 ? -0.12 : 0.12;
+    }
+    updateCloud();
+  };
   function switchYear(grade){
     document.querySelectorAll('.graduated_s').forEach(function(p){ p.style.display='none'; });
     var panel = document.getElementById(grade);
@@ -820,6 +869,8 @@
       else link.removeAttribute('aria-current');
     });
   }
+  var selected = document.getElementById(window.location.hash.slice(1));
+  if (selected && selected.classList.contains('graduated_s')) switchYear(selected.id);
   var cloud = document.getElementById('tagsList');
   if(cloud){
     cloud.addEventListener('click', function(e){
