@@ -1,2 +1,2 @@
-# Welcome to my Lab.
+# Welcome to IG Lab.
 
