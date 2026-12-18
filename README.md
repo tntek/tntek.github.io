@@ -1,2 +1,2 @@
-# Welcome to IG Lab.
+# Welcome to Intelligence Generalization (IG) Lab.
 
