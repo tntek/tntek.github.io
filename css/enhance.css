@@ -470,7 +470,7 @@ table.news-table .news-flag {
 }
 
 .footer-parent::after {
-    content: "© Copyright 2026 ARISE Lab · University of Shanghai for Science and Technology";
+    content: "© Copyright 2026 IG Lab · University of Shanghai for Science and Technology";
     display: block;
     margin-top: 18px;
     color: var(--upl-text-light);
