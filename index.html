@@ -768,13 +768,13 @@
                             <ul>
                                 <li class="news">[10/2026] <strong><i>Song Tang</i></strong> was invited to serve as a <strong><i>Area Chair</i></strong> for
                                     <strong><i>ICML 2027</i></strong> main track.</li>
-                                <li class="news">[<strong>TOP</strong>-09/2026] We got a <a
+                                <li class="news">[09/2026] We got a <a
                                         href="">paper</a>
                                     accepted by <strong><i>NeurIPS 2026</i></strong> (Oral, Top 0.3%)</li>
                                 <li class="news">[09/2026] We got two <a href="">papers (Oral+Poster)</a> accepted by <strong><i>NeurIPS 2026</i></strong></li>                                
                                 <li class="news">[09/2026] <strong><i>Song Tang</i></strong> was invited to serve as a <strong><i>Area Chair</i></strong> for
                                     <strong><i>ICLR 2027</i></strong> main track.</li>
-                                <li class="news">[<strong>TOP</strong>-08/2026] We got a <a
+                                <li class="news">[08/2026] We got a <a
                                         href="">paper</a>
                                     accepted by <strong><i>International Journal of Computer Vision</i></strong> (IJCV, IF=10.3)</li>
 
@@ -798,7 +798,7 @@
                                 <li class="news">[12/2025] We got a <a
                                         href="">papers</a> 
                                     accepted by <strong><i>Pattern Recognition</i></strong> (PR, IF=7.6)</li>
-                                <li class="news">[<strong>TOP</strong>-11/2025] We got a <a
+                                <li class="news">[11/2025] We got a <a
                                         href="">papers</a> 
                                     accepted by <strong><i>AAAI 2026</i></strong> (Oral, Top 4.3%)</li>
                                 <li class="news">[11/2025] We got a <a
@@ -815,7 +815,7 @@
                                 <li class="news">[02/2025] We got two <a
                                         href="">papers</a> 
                                     accepted by <strong><i>CVPR 2025</i></strong></li>
-                                <li class="news">[<strong>TOP</strong>-01/2025] We got a <a
+                                <li class="news">[01/2025] We got a <a
                                         href="">paper</a> 
                                     accepted by <strong><i>ICLR 2025</i></strong> (Oral, Top 1.8%)</li> 
                                 <li class="news">[12/2024] We got a <a
@@ -867,7 +867,7 @@
                                         href="https://doi.org/10.1108/RIA-07-2023-0086">paper</a>
                                     accepted by
                                     <strong><i>Robotic Intelligence and Automation</i></strong> (RIA, IF=2.373)</li>
-                                <li class="news">[<strong>TOP</strong>-09/2023] We got a <a
+                                <li class="news">[09/2023] We got a <a
                                         href="https://doi.org/10.1007/s11263-023-01892-w">paper</a>
                                     accepted by <strong><i>International Journal of Computer Vision</i></strong> (IJCV, IF=19.6)</li>
                                 <li class="news">[09/2023] <strong>Wenxin Su</strong> got the <strong>National Scholarship for Postgraduate Excellence 2023</strong> (Top 1%). Congratulation!
@@ -931,13 +931,11 @@
             if (!items.length) return;
             var rows = Array.prototype.map.call(items, function (li) {
                 var html = li.innerHTML.replace(/^\s+/, '');
-                var date = '', flag = '', dateOrder = 0;
+                var date = '', dateOrder = 0;
                 var m = html.match(/^\s*\[([^\]]+)\]\s*/);
                 if (m) {
                     html = html.slice(m[0].length);
-                    var parts = m[1].split('-');
-                    var d = parts[parts.length - 1].trim();
-                    if (parts.length > 1) flag = parts.slice(0, -1).join('-').trim();
+                    var d = m[1].split('-').pop().trim();
                     var dm = d.match(/(\d{1,2})\/(\d{4})/);
                     if (dm) {
                         var mi = parseInt(dm[1], 10) - 1;
@@ -949,9 +947,7 @@
                 }
                 return {
                     dateOrder: dateOrder,
-                    markup: '<tr><th scope="row">' + date +
-                        (flag ? '<span class="news-flag">' + flag + '</span>' : '') +
-                        '</th><td>' + html + '</td></tr>'
+                    markup: '<tr><th scope="row">' + date + '</th><td>' + html + '</td></tr>'
                 };
             });
             rows.sort(function (a, b) { return b.dateOrder - a.dateOrder; });
