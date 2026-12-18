@@ -927,12 +927,11 @@
         var months = ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec'];
         var NEWS_LIMIT = 10;
         document.querySelectorAll('.news-parent ul').forEach(function (ul) {
-            var items = Array.prototype.slice.call(ul.querySelectorAll('li.news'), 0, NEWS_LIMIT);
+            var items = ul.querySelectorAll('li.news');
             if (!items.length) return;
-            var rows = [];
-            items.forEach(function (li) {
+            var rows = Array.prototype.map.call(items, function (li) {
                 var html = li.innerHTML.replace(/^\s+/, '');
-                var date = '', flag = '';
+                var date = '', flag = '', dateOrder = 0;
                 var m = html.match(/^\s*\[([^\]]+)\]\s*/);
                 if (m) {
                     html = html.slice(m[0].length);
@@ -942,18 +941,25 @@
                     var dm = d.match(/(\d{1,2})\/(\d{4})/);
                     if (dm) {
                         var mi = parseInt(dm[1], 10) - 1;
+                        dateOrder = Number(dm[2]) * 12 + mi;
                         date = (months[mi] || dm[1]) + ' ' + dm[2];
                     } else {
                         date = d;
                     }
                 }
-                rows.push('<tr><th scope="row">' + date +
-                    (flag ? '<span class="news-flag">' + flag + '</span>' : '') +
-                    '</th><td>' + html + '</td></tr>');
+                return {
+                    dateOrder: dateOrder,
+                    markup: '<tr><th scope="row">' + date +
+                        (flag ? '<span class="news-flag">' + flag + '</span>' : '') +
+                        '</th><td>' + html + '</td></tr>'
+                };
             });
+            rows.sort(function (a, b) { return b.dateOrder - a.dateOrder; });
             var table = document.createElement('table');
             table.className = 'news-table';
-            table.innerHTML = '<tbody>' + rows.join('') + '</tbody>';
+            table.innerHTML = '<tbody>' + rows.slice(0, NEWS_LIMIT).map(function (row) {
+                return row.markup;
+            }).join('') + '</tbody>';
             ul.parentNode.replaceChild(table, ul);
         });
     }
