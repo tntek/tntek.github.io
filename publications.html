@@ -674,19 +674,15 @@
     <link href="./css/enhance.css" rel="stylesheet">
     <style type="text/css">
         #publications .publications-parent {
-            width: min(100% - 32px, 960px);
+            width: min(100% - 24px, 1080px);
             margin-inline: auto;
         }
-        #publications .publication-introduction { width: 100%; }
-        .publication-section { margin: 32px 0 44px; }
-        .publication-year-heading { margin: 22px 0 10px; font-size: 1.4rem; }
-        .publication-year-heading span {
-            display: inline-block;
-            padding: 3px 10px;
-            border: 1px solid #e3e7eb;
-            border-radius: 3px;
-            background: #f5f7f9;
-            color: #44505a;
+        #publications .publication-note { margin: 0 0 0.65rem; font: 0.9rem/1.38 "Segoe UI", Arial, sans-serif; }
+        #publications .publication-section { margin: 0.9rem 0 1.1rem; }
+        #publications .publication-section h2 {
+            margin: 0 0 0.38rem;
+            font-size: 1.18rem;
+            font-weight: 700;
         }
         @counter-style publication-reference {
             system: extends decimal;
@@ -695,7 +691,8 @@
         }
         .publication-list {
             list-style-type: publication-reference;
-            padding-inline-start: 2.75rem;
+            margin: 0;
+            padding-inline-start: 2.25rem;
         }
         .publication-list > li::marker {
             font-family: Arial, Helvetica, sans-serif;
@@ -703,45 +700,24 @@
         }
         #publications .publication-list .publication-content {
             display: list-item;
-            margin: 0 0 18px;
-            width: 100%;
-            padding: 0 0 12px 4px;
+            margin: 0 0 0.26rem;
+            padding: 0;
+            width: auto;
             text-align: left;
-        }
-        .publication-list .publication-title {
-            display: inline;
-            color: #17385a;
-            font-family: "Segoe UI", system-ui, sans-serif;
-            font-size: 1.125rem;
-            font-weight: 600;
-        }
-        .publication-list .publication-title:hover,
-        .publication-list .publication-title:focus-visible {
-            text-decoration: underline;
-            text-underline-offset: 0.16em;
-        }
-        .publication-list .publication-autors,
-        .publication-list .publication-journal,
-        .publication-list .publication-details {
-            margin: 3px 0 0;
-            font-family: Georgia, 'Times New Roman', Times, serif;
-            font-size: 1rem;
-            font-style: normal;
+            font-family: "Segoe UI", Arial, sans-serif;
+            font-size: 0.9rem;
+            line-height: 1.38;
             overflow-wrap: anywhere;
-        }
-        .publication-list .publication-autors {
-            color: #454b54;
-            font-size: 0.9375rem;
-            font-weight: 400;
-        }
-        .publication-list .publication-autors strong {
-            color: #26323f;
-            font-weight: 700;
-        }
-        .publication-number {
-            font-family: Arial, Helvetica, sans-serif;
             font-variant-numeric: lining-nums tabular-nums;
         }
+        #publications .publication-title {
+            font-family: inherit;
+            font-size: inherit;
+            font-weight: 500;
+            line-height: inherit;
+            color: inherit;
+        }
+        #publications .citation-doi { font-size: 0.92em; }
 
         .styles_typicalWrapper__1_Uvh::after {
             content: "|";
@@ -801,7 +777,7 @@
 <div class="publications-container screen-container" id="publications">
                         <div class="publications-parent">
                             <div class="heading-container">
-                                <div class="screen-heading page-heading"><span>Recent Publications</span></div>
+                                <div class="screen-heading page-heading"><span>Publications</span></div>
                                 <div></div>
                                 <div class="heading-seperator">
                                     <div class="seperator-line">
@@ -811,268 +787,113 @@
                                     </div>
                                 </div>
                             </div>
-                            <div class="publication-introduction">
-                                <p><b>Note.</b> An asterisk (*) marks the corresponding author. <strong>Bold author names</strong> indicate IG Lab members. Only publications from the past <strong>three years</strong> are listed here.</p>
-                                <p><a href="https://scholar.google.com/citations?user=8uhkD9QAAAAJ&amp;hl=en">Full list of
-                                        publications in Google Scholar</a>.</p>
-                            </div>
+                            <p class="publication-note"><strong>Note.</strong> An asterisk (*) marks the corresponding author. <strong>Bold author names</strong> indicate IG Lab members.</p>
 
-                            <section class="publication-section" aria-labelledby="publications-2026">
-                                <h2 id="publications-2026" class="publication-year-heading"><span class="publication-number">2026</span></h2>
+                            <section class="publication-section" aria-labelledby="publications-conference">
+                                <h2 id="publications-conference">Conference Papers</h2>
                                 <ol class="publication-list" reversed>
-                                    <li class="publication-content">
-                                        <a class="publication-title" href="https://neurips.cc/virtual/2026/oral/154915">Spectral Energy Allocation Enables Source-Free Domain Adaptation in Time Series Forecasting</a>
-                                        <p class="publication-autors">Z. Mei, G. Xu, M. H. Moslemi, R. Fang, N. Hosseini Dashtbayaz, Z. Wang, J. Zhou, H. Jiang, <strong>S. Tang</strong>, C. Ling, B. Wang</p>
-                                        <p class="publication-journal">Advances in Neural Information Processing Systems (NeurIPS) · Oral</p>
-                                    </li>
-                                    <li class="publication-content">
-                                        <a class="publication-title" href="https://neurips.cc/virtual/2026/poster/150104">Unsupervised Unlearnable Segmentation via Semantic Structure Disruption</a>
-                                        <p class="publication-autors">J. Cai, Z. Li, G. Xu, R. Fang, H. Zheng, Z. Mei, <strong>S. Tang</strong>, C. Ling, B. Wang</p>
-                                        <p class="publication-journal">Advances in Neural Information Processing Systems (NeurIPS)</p>
-                                    </li>
-                                    <li class="publication-content">
-                                        <a class="publication-title" href="https://doi.org/10.1016/j.isprsjprs.2026.08.038">Synergizing motion and depth: A distilled dual-branch network for moving infrared small target detection</a>
-                                        <p class="publication-autors">D. Luo, Y. Xiang, H. Wang, L. Ji, <strong>S. Tang</strong>, M. Ye</p>
-                                        <p class="publication-journal">ISPRS Journal of Photogrammetry and Remote Sensing</p>
-                                        <p class="publication-details">Vol. <span class="publication-number">242</span> · pp. <span class="publication-number">184</span>–<span class="publication-number">197</span> · DOI <span class="publication-number">10</span>.<span class="publication-number">1016</span>/j.isprsjprs.<span class="publication-number">2026</span>.<span class="publication-number">08</span>.<span class="publication-number">038</span></p>
-                                    </li>
-                                    <li class="publication-content">
-                                        <a class="publication-title" href="https://doi.org/10.1016/j.fss.2026.110081">Fuzzy-dependent soft-switched 𝐻∞ load frequency control for heterogeneous power systems with multiple-transmission delays</a>
-                                        <p class="publication-autors"><strong>L. Chen</strong>, <strong>J. Luo</strong>, <strong>S. Tang</strong>, K. Shi, R. Zhang, J. Cheng</p>
-                                        <p class="publication-journal">Fuzzy Sets and Systems</p>
-                                        <p class="publication-details">Vol. <span class="publication-number">545</span> · Article no. <span class="publication-number">110081</span> · DOI <span class="publication-number">10</span>.<span class="publication-number">1016</span>/j.fss.<span class="publication-number">2026</span>.<span class="publication-number">110081</span></p>
-                                    </li>
-                                    <li class="publication-content">
-                                        <a class="publication-title" href="https://doi.org/10.1145/3767308.3835429">Self-Teaching for Source-Free Object Detection: Learning by Cross-Examining Target Data</a>
-                                        <p class="publication-autors">F. Liu, M. Ye, S. Li, L. Ji, <strong>S. Tang</strong>, C. Zhu</p>
-                                        <p class="publication-journal">Proceedings of the <span class="publication-number">34</span>th ACM International Conference on Multimedia (ACM MM)</p>
-                                        <p class="publication-details">pp. <span class="publication-number">6264</span>–<span class="publication-number">6272</span> · DOI <span class="publication-number">10</span>.<span class="publication-number">1145</span>/<span class="publication-number">3767308</span>.<span class="publication-number">3835429</span></p>
-                                    </li>
-                                    <li class="publication-content">
-                                        <a class="publication-title" href="https://doi.org/10.1145/3767308.3835297">Reliable Pseudo-Labeling via Pairwise Discriminative Comparison for Unsupervised Prompt Tuning</a>
-                                        <p class="publication-autors">R. Li, M. Ye, L. Zhou, X.-Q. Fan, <strong>S. Tang</strong>, L. Ji, X. Zhu</p>
-                                        <p class="publication-journal">Proceedings of the <span class="publication-number">34</span>th ACM International Conference on Multimedia (ACM MM)</p>
-                                        <p class="publication-details">pp. <span class="publication-number">5096</span>–<span class="publication-number">5105</span> · DOI <span class="publication-number">10</span>.<span class="publication-number">1145</span>/<span class="publication-number">3767308</span>.<span class="publication-number">3835297</span></p>
-                                    </li>
-                                    <li class="publication-content">
-                                        <a class="publication-title" href="https://doi.org/10.1016/j.patcog.2026.113850">Source-Free Domain Adaptive Object Detection with Semantics Compensation</a>
-                                        <p class="publication-autors"><strong>S. Tang</strong>, <strong>J. Yang</strong>, M. Ye, B. Wang, Y. Gan, X. Zhu</p>
-                                        <p class="publication-journal">Pattern Recognition</p>
-                                        <p class="publication-details">Vol. <span class="publication-number">179</span> · Part D · Article no. <span class="publication-number">113850</span> · DOI <span class="publication-number">10</span>.<span class="publication-number">1016</span>/j.patcog.<span class="publication-number">2026</span>.<span class="publication-number">113850</span></p>
-                                    </li>
-                                    <li class="publication-content">
-                                        <a class="publication-title" href="https://doi.org/10.1016/j.neucom.2026.134242">Progressive category prototype optimization for black-box domain adaptation</a>
-                                        <p class="publication-autors">R. Li, L. Zhou, <strong>S. Tang</strong>, Y. Gan, M. Ye</p>
-                                        <p class="publication-journal">Neurocomputing</p>
-                                        <p class="publication-details">Vol. <span class="publication-number">697</span> · Article no. <span class="publication-number">134242</span> · DOI <span class="publication-number">10</span>.<span class="publication-number">1016</span>/j.neucom.<span class="publication-number">2026</span>.<span class="publication-number">134242</span></p>
-                                    </li>
-                                    <li class="publication-content">
-                                        <a class="publication-title" href="https://doi.org/10.1007/s11263-026-03023-7">Source-Free Domain Adaptation with Vision-Language Prior</a>
-                                        <p class="publication-autors"><strong>S. Tang</strong>, <strong>Y. Bai</strong>, <strong>W. Su</strong>, M. Ye, J. Zhang, X. Zhu</p>
-                                        <p class="publication-journal">International Journal of Computer Vision (IJCV)</p>
-                                        <p class="publication-details">Vol. <span class="publication-number">134</span> · No. <span class="publication-number">10</span> · Article no. <span class="publication-number">433</span> · DOI <span class="publication-number">10</span>.<span class="publication-number">1007</span>/s<span class="publication-number">11263</span>-<span class="publication-number">026</span>-<span class="publication-number">03023</span>-<span class="publication-number">7</span></p>
-                                    </li>
-                                    <li class="publication-content">
-                                        <a class="publication-title" href="https://doi.org/10.1109/RCAR70436.2026.11765350">ScolioMorph: A Dual-Stream Transformer-Wavelet Network for Spinal CT-MR Registration</a>
-                                        <p class="publication-autors">P. Chen, J. Xue, Y. Dong, C. Wang, P. Lin, <strong>S. Tang</strong>, L. Chen, X. Qi, Y. Hu, Y. Zhao</p>
-                                        <p class="publication-journal">IEEE International Conference on Real-time Computing and Robotics (RCAR)</p>
-                                        <p class="publication-details">pp. <span class="publication-number">100</span>–<span class="publication-number">105</span> · DOI <span class="publication-number">10</span>.<span class="publication-number">1109</span>/RCAR<span class="publication-number">70436</span>.<span class="publication-number">2026</span>.<span class="publication-number">11765350</span></p>
-                                    </li>
-                                    <li class="publication-content">
-                                        <a class="publication-title" href="https://doi.org/10.1016/j.patcog.2025.112827">Source-Free Domain Adaptation via Multimodal Space-Guided Alignment</a>
-                                        <p class="publication-autors"><strong>L. Chen</strong>, <strong>Y. Bai</strong>, Y. Hu, Q. Wang, X. Qi</p>
-                                        <p class="publication-journal">Pattern Recognition (PR)</p>
-                                        <p class="publication-details">Vol. <span class="publication-number">173</span> · Article no. <span class="publication-number">112827</span> · DOI <span class="publication-number">10</span>.<span class="publication-number">1016</span>/j.patcog.<span class="publication-number">2025</span>.<span class="publication-number">112827</span></p>
-                                    </li>
-                                    <li class="publication-content">
-                                        <a class="publication-title" href="https://doi.org/10.1109/TCSVT.2025.3642573">From Point to Flow: Enhancing Unsupervised Domain Adaptation With Flow Classification</a>
-                                        <p class="publication-autors">L. Zhou, M. Ye*, N. Li, <strong>S. Tang</strong>, X.-Q. Fan, L. Deng, Z. Lei, X. Zhu</p>
-                                        <p class="publication-journal">IEEE Transactions on Circuits and Systems for Video Technology (TCSVT)</p>
-                                        <p class="publication-details">Vol. <span class="publication-number">36</span> · No. <span class="publication-number">5</span> · pp. <span class="publication-number">6319</span>–<span class="publication-number">6333</span> · DOI <span class="publication-number">10</span>.<span class="publication-number">1109</span>/TCSVT.<span class="publication-number">2025</span>.<span class="publication-number">3642573</span></p>
-                                    </li>
-                                    <li class="publication-content">
-                                        <a class="publication-title" href="https://proceedings.iclr.cc/paper_files/paper/2026/hash/b37c2e26b75ee02fcabd65a2a0367136-Abstract-Conference.html">Consistent Text-to-Image Generation via Scene De-Contextualization</a>
-                                        <p class="publication-autors"><strong>S. Tang</strong>, <strong>P. Gong</strong>, <strong>K. Li</strong>, <strong>K. Guo</strong>, B. Wang, M. Ye, J. Zhang, X. Zhu</p>
-                                        <p class="publication-journal">International Conference on Learning Representations (ICLR)</p>
-                                    </li>
-                                    <li class="publication-content">
-                                        <a class="publication-title" href="https://proceedings.iclr.cc/paper_files/paper/2026/hash/9a62e7b62af323594450ba36bc01e7d1-Abstract-Conference.html">SAGA: Structural Aggregation Guided Alignment with Dynamic View and Neighborhood Order Selection for Multiview Graph Domain Adaptation</a>
-                                        <p class="publication-autors">R. Fang, J. Zhao, S. Wang, R. Pu, B. Li, J. Cai, Z. Li, Z. Jing, J. Zhu, <strong>S. Tang</strong>, C. Ling, B. Wang</p>
-                                        <p class="publication-journal">International Conference on Learning Representations (ICLR)</p>
-                                    </li>
-                                    <li class="publication-content">
-                                        <a class="publication-title" href="https://doi.org/10.1109/TMM.2026.3677684">Illumination-Aware Visible Generative Flows for Thermal Pedestrian Detection</a>
-                                        <p class="publication-autors">T. Li, S. Li, T. Wu, Z. Rao, <strong>S. Tang</strong>, L. Ji, M. Ye</p>
-                                        <p class="publication-journal">IEEE Transactions on Multimedia (TMM)</p>
-                                        <p class="publication-details">Vol. <span class="publication-number">28</span> · pp. <span class="publication-number">8066</span>–<span class="publication-number">8079</span> · DOI <span class="publication-number">10</span>.<span class="publication-number">1109</span>/TMM.<span class="publication-number">2026</span>.<span class="publication-number">3677684</span></p>
-                                    </li>
-                                    <li class="publication-content">
-                                        <a class="publication-title" href="https://doi.org/10.1609/aaai.v40i25.39247">Graph Domain Adaptation via Homophily-Agnostic Reconstructing Structure</a>
-                                        <p class="publication-autors">R. Fang, S. Wang, R. Pu, Q. Zeng, H. Zheng, Z. Wang, J. Cai, Z. Mei, <strong>S. Tang</strong>, C. Ling, B. Wang</p>
-                                        <p class="publication-journal">Proceedings of the AAAI Conference on Artificial Intelligence (AAAI)</p>
-                                        <p class="publication-details">Vol. <span class="publication-number">40</span> · No. <span class="publication-number">25</span> · pp. <span class="publication-number">21047</span>–<span class="publication-number">21055</span> · DOI <span class="publication-number">10</span>.<span class="publication-number">1609</span>/aaai.v<span class="publication-number">40</span>i<span class="publication-number">25</span>.<span class="publication-number">39247</span></p>
-                                    </li>
-                                    <li class="publication-content">
-                                        <a class="publication-title" href="https://doi.org/10.1109/TMM.2025.3632642">Long-Short Match for Lost Control in UAV Multi-Object Tracking</a>
-                                        <p class="publication-autors">Z. Zou, M. Ye, L. Ji, L. Zhou, <strong>S. Tang</strong>, Y. Gan, S. Li</p>
-                                        <p class="publication-journal">IEEE Transactions on Multimedia (TMM)</p>
-                                        <p class="publication-details">Vol. <span class="publication-number">28</span> · pp. <span class="publication-number">786</span>–<span class="publication-number">800</span> · DOI <span class="publication-number">10</span>.<span class="publication-number">1109</span>/TMM.<span class="publication-number">2025</span>.<span class="publication-number">3632642</span></p>
-                                    </li>
+                                    <li class="publication-content"><strong>Song Tang</strong>, <strong>Wenxin Su</strong>, <strong>Kunyu Li</strong>, Mao Ye, Boyu Wang, <strong>Lijuan Chen</strong>, and Xiatian Zhu. “<span class="publication-title">Causality-Inspired Unified Source-Free Domain Adaptation</span>,” <em>International Conference on Learning Representations (ICLR)</em>, 2027 (Accepted).</li>
+                                    <li class="publication-content">Z. Mei, G. Xu, M. H. Moslemi, R. Fang, N. Hosseini Dashtbayaz, Z. Wang, J. Zhou, H. Jiang, <strong>S. Tang</strong>, C. Ling, and B. Wang. “<span class="publication-title">Spectral Energy Allocation Enables Source-Free Domain Adaptation in Time Series Forecasting</span>,” <em>Advances in Neural Information Processing Systems (NeurIPS)</em>, 2026 (<strong class="citation-status">Oral</strong>).</li>
+                                    <li class="publication-content">J. Cai, Z. Li, G. Xu, R. Fang, H. Zheng, Z. Mei, <strong>S. Tang</strong>, C. Ling, and B. Wang. “<span class="publication-title">Unsupervised Unlearnable Segmentation via Semantic Structure Disruption</span>,” <em>Advances in Neural Information Processing Systems (NeurIPS)</em>, 2026 (<strong class="citation-status">Poster</strong>).</li>
+                                    <li class="publication-content">Renjie Li, Mao Ye, Lihua Zhou, Xu-Qian Fan, <strong>Song Tang</strong>, Luping Ji, and Xiatian Zhu. “<span class="publication-title">Reliable Pseudo-Labeling via Pairwise Discriminative Comparison for Unsupervised Prompt Tuning</span>,” <em>Proceedings of the 34th ACM International Conference on Multimedia (ACM MM)</em>, pp. 5096–5105, 2026. <span class="citation-doi">DOI: 10.1145/3767308.3835297</span></li>
+                                    <li class="publication-content">Fuping Liu, Mao Ye, Shuaifeng Li, Luping Ji, <strong>Song Tang</strong>, and Ce Zhu. “<span class="publication-title">Self-Teaching for Source-Free Object Detection: Learning by Cross-Examining Target Data</span>,” <em>Proceedings of the 34th ACM International Conference on Multimedia (ACM MM)</em>, pp. 6264–6272, 2026. <span class="citation-doi">DOI: 10.1145/3767308.3835429</span></li>
+                                    <li class="publication-content">Peng Chen, Jianchao Xue, Yuan Dong, Chongyang Wang, Peng Lin, <strong>Song Tang</strong>, Lijuan Chen, Xiaozhi Qi, Ying Hu, and Yu Zhao. “<span class="publication-title">ScolioMorph: A Dual-Stream Transformer-Wavelet Network for Spinal CT-MR Registration</span>,” <em>IEEE International Conference on Real-time Computing and Robotics (RCAR)</em>, pp. 100–105, 2026. <span class="citation-doi">DOI: 10.1109/RCAR70436.2026.11765350</span></li>
+                                    <li class="publication-content">Ruiyi Fang, Shuo Wang, Ruizhi Pu, QIUHAO Zeng, Hao Zheng, Ziyan Wang, Jiale Cai, Zhimin Mei, <strong>Song Tang</strong>, Charles Ling, and Boyu Wang. “<span class="publication-title">Graph Domain Adaptation via Homophily-Agnostic Reconstructing Structure</span>,” <em>Proceedings of the AAAI Conference on Artificial Intelligence (AAAI)</em>, vol. 40, no. 25, pp. 21047–21055, 2026 (<strong class="citation-status">Oral</strong>). <span class="citation-doi">DOI: 10.1609/aaai.v40i25.39247</span></li>
+                                    <li class="publication-content"><strong>S. Tang</strong>, <strong>P. Gong</strong>, <strong>K. Li</strong>, <strong>K. Guo</strong>, B. Wang, M. Ye, J. Zhang, and X. Zhu. “<span class="publication-title">Consistent Text-to-Image Generation via Scene De-Contextualization</span>,” <em>International Conference on Learning Representations (ICLR)</em>, 2026 (<strong class="citation-status">Poster</strong>).</li>
+                                    <li class="publication-content">R. Fang, J. Zhao, S. Wang, R. Pu, B. Li, J. Cai, Z. Li, Z. Jing, J. Zhu, <strong>S. Tang</strong>, C. Ling, and B. Wang. “<span class="publication-title">SAGA: Structural Aggregation Guided Alignment with Dynamic View and Neighborhood Order Selection for Multiview Graph Domain Adaptation</span>,” <em>International Conference on Learning Representations (ICLR)</em>, 2026 (<strong class="citation-status">Poster</strong>).</li>
+                                    <li class="publication-content">Ting Li, Mao Ye, Tianwen Wu, Nianxin Li, Shuaifeng Li, <strong>Song Tang</strong>, and Luping Ji. “<span class="publication-title">Pseudo Visible Feature Fine-Grained Fusion for Thermal Object Detection</span>,” <em>IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR)</em>, pp. 6710–6719, 2025. <span class="citation-doi">DOI: 10.1109/cvpr52734.2025.00629</span></li>
+                                    <li class="publication-content"><strong>Song Tang</strong>, <strong>Wenxin Su</strong>, Yan Gan, Mao Ye*, Jianwei Zhang, and Xiatian Zhu*. “<span class="publication-title">Proxy Denoising for Source-Free Domain Adaptation</span>,” <em>International Conference on Learning Representations (ICLR)</em>, 2025 (<strong class="citation-status">Oral, top 1.8%</strong>).</li>
+                                    <li class="publication-content">Nianxin Li, Mao Ye, Lihua Zhou, <strong>Song Tang</strong>, Yan Gan, Zizhuo Liang, and Xiatian Zhu. “<span class="publication-title">Self-Prompting Analogical Reasoning for UAV Object Detection</span>,” <em>Annual AAAI Conference on Artificial Intelligence (AAAI)</em>, vol. 39, no. 17, pp. 18412–18420, 2025 (<strong class="citation-status">Poster</strong>). <span class="citation-doi">DOI: 10.1609/aaai.v39i17.34026</span></li>
+                                    <li class="publication-content"><strong>Wenxin Su</strong>, <strong>Song Tang*</strong>, Xiaofeng Liu, Xiaojing Yi, Mao Ye, <strong>Chunxiao Zu</strong>, Jiahao Li, and Xiatian Zhu. “<span class="publication-title">Domain Adaptive Diabetic Retinopathy Grading with Model Absence and Flowing Data</span>,” <em>IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR)</em>, pp. 28337–28346, 2025. <span class="citation-doi">DOI: 10.1109/CVPR52734.2025.02639</span></li>
+                                    <li class="publication-content">Nianxin Li, Mao Ye, Lihua Zhou, Shuaifeng Li, <strong>Song Tang</strong>, Luping Ji, and Ce Zhu. “<span class="publication-title">Multimodal Causal Reasoning for UAV Object Detection</span>,” <em>Advances in Neural Information Processing Systems (NeurIPS)</em>, vol. 38, pp. 186269–186294, 2025. <span class="citation-doi">DOI: 10.52202/085713-5604</span></li>
+                                    <li class="publication-content">Siying Xiao, Mao Ye, Qichen He, Shuaifeng Li, <strong>Song Tang</strong>, and Xiatian Zhu. “<span class="publication-title">Adversarial Experts Model for Black-box Domain Adaptation</span>,” <em>ACM Multimedia (ACM-MM)</em>, pp. 8982–8991, 2024. <span class="citation-doi">DOI: 10.1145/3664647.3681123</span></li>
+                                    <li class="publication-content"><strong>Song Tang</strong>, <strong>Wenxin Su</strong>, Mao Ye, and Xiatian Zhu. “<span class="publication-title">Source-Free Domain Adaptation with Frozen Multimodal Foundation Model</span>,” <em>IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR)</em>, pp. 23711–23720, 2024. <span class="citation-doi">DOI: 10.1109/CVPR52733.2024.02238</span></li>
+                                    <li class="publication-content">Shuaifeng Li, Mao Ye, Lihua Zhou, Nianxin Li, Siying Xiao, <strong>Song Tang</strong>, and Xiatian Zhu. “<span class="publication-title">Cloud Object Detector Adaptation by Integrating Different Source Knowledge</span>,” <em>Advances in Neural Information Processing Systems (NeurIPS)</em>, vol. 37, pp. 25251–25283, 2024. <span class="citation-doi">DOI: 10.52202/079017-0796</span></li>
+                                    <li class="publication-content">Jinpeng Mi, <strong>Song Tang</strong>, Zhiyuan Ma, Dan Liu, Qingdu Li, and Jianwei Zhang. “<span class="publication-title">Weakly Supervised Referring Expression Grounding via Target-Guided Knowledge Distillation</span>,” <em>2023 IEEE International Conference on Robotics and Automation (ICRA)</em>, pp. 8299–8305, 2023. <span class="citation-doi">DOI: 10.1109/icra48891.2023.10161294</span></li>
+                                    <li class="publication-content"><strong>Song Tang</strong>, Yuji Shi, Zhiyuan Ma, Jian Li, Jianzhi Lyu, Qingdu Li, and Jianwei Zhang. “<span class="publication-title">Model Adaptation through Hypothesis Transfer with Gradual Knowledge Distillation</span>,” <em>2021 IEEE/RSJ International Conference on Intelligent Robots and Systems (IROS)</em>, pp. 5679–5685, 2021. <span class="citation-doi">DOI: 10.1109/iros51168.2021.9636206</span></li>
+                                    <li class="publication-content"><strong>Song Tang</strong>, Yunfeng Ji, Jianzhi Lyu, Jinpeng Mi, Qingdu Li, and Jianwei Zhang. “<span class="publication-title">Visual Domain Adaptation Exploiting Confidence-Samples</span>,” <em>2019 IEEE/RSJ International Conference on Intelligent Robots and Systems (IROS)</em>, pp. 1173–1179, 2019. <span class="citation-doi">DOI: 10.1109/iros40897.2019.8967714</span></li>
+                                    <li class="publication-content">Hongzhuo Liang, Xiaojian Ma, Shuang Li, Michael Gorner, <strong>Song Tang</strong>, Bin Fang, Fuchun Sun, and Jianwei Zhang. “<span class="publication-title">PointNetGPD: Detecting Grasp Configurations from Point Sets</span>,” <em>2019 International Conference on Robotics and Automation (ICRA)</em>, pp. 3629–3635, 2019. <span class="citation-doi">DOI: 10.1109/ICRA.2019.8794435</span></li>
+                                    <li class="publication-content">L Chen, <strong>S Tang</strong>, F Yang, and S Zhong. “<span class="publication-title">Co-Existing of Multi-Attractor and Chaotic Transition in a Strong Hyperchaotic System</span>,” <em>16th International Computer Conference on Wavelet Active Media Technology and Information Processing (ICCWAMTIP)</em>, pp. 49–54, 2019.</li>
+                                    <li class="publication-content">Jie Leng, <strong>Song Tang</strong>, Yunfeng Ji, Na Liu, Qingdu Li, and Jianwei Zhang. “<span class="publication-title">Efficient Framework for a Biped Humanoid Robot to learn walking</span>,” <em>IEEE International Conference on Cyborg and Bionic Systems (CBS), conference program</em>, 2019.</li>
+                                    <li class="publication-content"><strong>Song Tang</strong>, Lijuan Chen, Jinpeng Mi, Mao Ye, Qingdu Li, and Jianwei Zhang. “<span class="publication-title">Adaptive pedestrian detection by modulating features in dynamical environment</span>,” <em>2017 IEEE International Conference on Robotics and Biomimetics (ROBIO)</em>, pp. 62–67, 2017. <span class="citation-doi">DOI: 10.1109/robio.2017.8324395</span></li>
+                                    <li class="publication-content"><strong>Song Tang</strong>, Zhixian Chen, Lijuan Chen, and Mao Ye. “<span class="publication-title">Domain adaptation of image classification exploiting target adaptive collaborative local-neighbor representation</span>,” <em>2016 13th International Computer Conference on Wavelet Active Media Technology and Information Processing (ICCWAMTIP)</em>, pp. 154–157, 2016. <span class="citation-doi">DOI: 10.1109/iccwamtip.2016.8079827</span></li>
+                                    <li class="publication-content">Xudong Li, Mao Ye, Dan Liu, Feng Zhang, and <strong>Song Tang</strong>. “<span class="publication-title">Memory-based object detection in surveillance scenes</span>,” <em>2016 IEEE International Conference on Multimedia and Expo (ICME)</em>, pp. 1–6, 2016. <span class="citation-doi">DOI: 10.1109/icme.2016.7552920</span></li>
+                                    <li class="publication-content">Qingdu Li, <strong>Song Tang</strong>, and Xin Feng. “<span class="publication-title">Computing 1D discontinuous boundaries of dynamical systems</span>,” <em>2012 24th Chinese Control and Decision Conference (CCDC)</em>, pp. 1427–1430, 2012. <span class="citation-doi">DOI: 10.1109/ccdc.2012.6244229</span></li>
                                 </ol>
                             </section>
 
-                            <section class="publication-section" aria-labelledby="publications-2025">
-                                <h2 id="publications-2025" class="publication-year-heading"><span class="publication-number">2025</span></h2>
+                            <section class="publication-section" aria-labelledby="publications-journal">
+                                <h2 id="publications-journal">Journal Articles</h2>
                                 <ol class="publication-list" reversed>
-                                    <li class="publication-content">
-                                        <a class="publication-title" href="https://proceedings.neurips.cc/paper_files/paper/2025/hash/f5a24b8fa97f7073aff5e8baadf583f1-Abstract-Conference.html">Multimodal Causal Reasoning for UAV Object Detection</a>
-                                        <p class="publication-autors">N. Li, M. Ye, L. Zhou, S. Li, <strong>S. Tang</strong>, L. Ji, C. Zhu</p>
-                                        <p class="publication-journal">Advances in Neural Information Processing Systems (NeurIPS)</p>
-                                        <p class="publication-details">Vol. <span class="publication-number">38</span> · pp. <span class="publication-number">186269</span>–<span class="publication-number">186294</span> · DOI <span class="publication-number">10</span>.<span class="publication-number">52202</span>/<span class="publication-number">085713</span>-<span class="publication-number">5604</span></p>
-                                    </li>
-                                    <li class="publication-content">
-                                        <a class="publication-title" href="https://ieeexplore.ieee.org/abstract/document/10736009">Intelligent Event-Triggered H∞ Load Frequency Control for Power Systems With Multiple-Resource Delays</a>
-                                        <p class="publication-autors"><strong>J. Luo</strong>, <strong>L. Chen*</strong>, K. Shi, <strong>S. Tang</strong>, R, Zhang, J. Cheng and J.H. Park</p>
-                                        <p class="publication-journal">IEEE Transactions on Circuits and Systems I: Regular Papers</p>
-                                        <p class="publication-details">Vol. <span class="publication-number">72</span> · No. <span class="publication-number">7</span> · pp. <span class="publication-number">3695</span>–<span class="publication-number">3705</span> · DOI <span class="publication-number">10</span>.<span class="publication-number">1109</span>/TCSI.<span class="publication-number">2024</span>.<span class="publication-number">3483553</span></p>
-                                    </li>
-                                    <li class="publication-content">
-                                        <a class="publication-title" href="https://link.springer.com/article/10.1007/s00521-025-11253-y">Learning economically for Chinese word segmentation: tuning pretrained model via active learning and N-gram preference</a>
-                                        <p class="publication-autors">Z. Ma*, J. Qin, <strong>S. Tang</strong>, J. Mi, D. Liu</p>
-                                        <p class="publication-journal">Neural Computing and Applications</p>
-                                        <p class="publication-details">Vol. <span class="publication-number">37</span> · No. <span class="publication-number">19</span> · pp. <span class="publication-number">14453</span>–<span class="publication-number">14470</span> · DOI <span class="publication-number">10</span>.<span class="publication-number">1007</span>/s<span class="publication-number">00521</span>-<span class="publication-number">025</span>-<span class="publication-number">11253</span>-y</p>
-                                    </li>
-                                    <li class="publication-content">
-                                        <a class="publication-title" href="https://doi.org/10.1049/cit2.12228">Model adaptation via credible local context representation</a>
-                                        <p class="publication-autors"><strong>S. Tang</strong>, <strong>W. Su</strong>, Y. Yang, <strong>L. Chen</strong> and M. Ye</p>
-                                        <p class="publication-journal">CAAI Transactions on Intelligence Technology</p>
-                                        <p class="publication-details">Vol. <span class="publication-number">10</span> · No. <span class="publication-number">3</span> · pp. <span class="publication-number">638</span>–<span class="publication-number">651</span> · DOI <span class="publication-number">10</span>.<span class="publication-number">1049</span>/cit<span class="publication-number">2</span>.<span class="publication-number">12228</span></p>
-                                    </li>
-                                    <li class="publication-content">
-                                        <a class="publication-title" href="https://openaccess.thecvf.com/content/CVPR2025/html/Su_Domain_Adaptive_Diabetic_Retinopathy_Grading_with_Model_Absence_and_Flowing_Data_CVPR_2025_paper.html">Domain Adaptive Diabetic Retinopathy Grading with Model Absence and Flowing Data</a>
-                                        <p class="publication-autors"><strong>W. Su</strong>, <strong>S. Tang*</strong>, X. Liu, X. Yi, M. Ye, C. Zu, J. Li, X. Zhu</p>
-                                        <p class="publication-journal">IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR)</p>
-                                        <p class="publication-details">pp. <span class="publication-number">28337</span>–<span class="publication-number">28346</span></p>
-                                    </li>
-                                    <li class="publication-content">
-                                        <a class="publication-title" href="https://openaccess.thecvf.com/content/CVPR2025/html/Li_Pseudo_Visible_Feature_Fine-Grained_Fusion_for_Thermal_Object_Detection_CVPR_2025_paper.html">Pseudo Visible Feature Fine-Grained Fusion for Thermal Object Detection</a>
-                                        <p class="publication-autors">T. Li, M. Ye, T. Wu, N. Li, S. Li, <strong>S. Tang</strong>, L. Ji</p>
-                                        <p class="publication-journal">IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR)</p>
-                                        <p class="publication-details">pp. <span class="publication-number">6710</span>–<span class="publication-number">6719</span></p>
-                                    </li>
-                                    <li class="publication-content">
-                                        <a class="publication-title" href="https://proceedings.iclr.cc/paper_files/paper/2025/hash/cd5404354496e39d37b7947d8a0d7b72-Abstract-Conference.html">Proxy Denoising for Source-Free Domain Adaptation</a>
-                                        <p class="publication-autors"><strong>Song Tang</strong>, <strong>Wenxin Su</strong>, Y. Gan, M. Ye, J. Zhang, X. Zhu</p>
-                                        <p class="publication-journal">International Conference on Learning Representations (ICLR)</p>
-                                    </li>
-                                    <li class="publication-content">
-                                        <a class="publication-title" href="https://doi.org/10.1609/aaai.v39i17.34026">Self-Prompting Analogical Reasoning for UAV Object Detection</a>
-                                        <p class="publication-autors">N. Li, M. Ye, L. Zhou, <strong>Song Tang</strong>, Y. Gan, Z. Liang, X. Zhu</p>
-                                        <p class="publication-journal">Annual AAAI Conference on Artificial Intelligence (AAAI)</p>
-                                        <p class="publication-details">Vol. <span class="publication-number">39</span> · No. <span class="publication-number">17</span> · pp. <span class="publication-number">18412</span>–<span class="publication-number">18420</span> · DOI <span class="publication-number">10</span>.<span class="publication-number">1609</span>/aaai.v<span class="publication-number">39</span>i<span class="publication-number">17</span>.<span class="publication-number">34026</span></p>
-                                    </li>
-                                    <li class="publication-content">
-                                        <a class="publication-title" href="https://www.mdpi.com/2227-7390/13/9/1491">Gradual Geometry-Guided Knowledge Distillation for Source-Data-Free Domain Adaptation</a>
-                                        <p class="publication-autors">Y. Zhang, <strong>S. Tang*</strong></p>
-                                        <p class="publication-journal">Mathematics</p>
-                                        <p class="publication-details">Vol. <span class="publication-number">13</span> · No. <span class="publication-number">9</span> · Article no. <span class="publication-number">1491</span> · DOI <span class="publication-number">10</span>.<span class="publication-number">3390</span>/math<span class="publication-number">13091491</span></p>
-                                    </li>
-                                    <li class="publication-content">
-                                        <a class="publication-title" href="https://ieeexplore.ieee.org/document/10758825">LESEP: Boosting Adversarial Transferability via Latent Encoding and Semantic Embedding Perturbations</a>
-                                        <p class="publication-autors">Y. Gan, C. Wu, D. Ouyang, <strong>S. Tang</strong>, M. Ye and T. Xiang</p>
-                                        <p class="publication-journal">IEEE Transactions on Circuits and Systems for Video Technology</p>
-                                        <p class="publication-details">Vol. <span class="publication-number">35</span> · No. <span class="publication-number">4</span> · pp. <span class="publication-number">3368</span>–<span class="publication-number">3382</span> · DOI <span class="publication-number">10</span>.<span class="publication-number">1109</span>/TCSVT.<span class="publication-number">2024</span>.<span class="publication-number">3502693</span></p>
-                                    </li>
-                                    <li class="publication-content">
-                                        <a class="publication-title" href="https://doi.org/10.1016/j.media.2024.103412">Few-Shot Medical Image Segmentation with High-Fidelity Prototypes</a>
-                                        <p class="publication-autors"><strong>S. Tang</strong>, <strong>S. Yan</strong>, X. Qi, <strong>J. Gao</strong>, M. Ye, J. Zhang, X. Zhu</p>
-                                        <p class="publication-journal">Medical Image Analysis</p>
-                                        <p class="publication-details">Vol. <span class="publication-number">100</span> · Article no. <span class="publication-number">103412</span> · DOI <span class="publication-number">10</span>.<span class="publication-number">1016</span>/j.media.<span class="publication-number">2024</span>.<span class="publication-number">103412</span></p>
-                                    </li>
-                                    <li class="publication-content">
-                                        <a class="publication-title" href="https://doi.org/10.1109/LSP.2024.3521663">Adaptive Surveillance Video Compression With Background Hyperprior</a>
-                                        <p class="publication-autors">Y. Zhao, <strong>S. Tang</strong>, M. Ye</p>
-                                        <p class="publication-journal">IEEE Signal Processing Letters</p>
-                                        <p class="publication-details">Vol. <span class="publication-number">32</span> · pp. <span class="publication-number">456</span>–<span class="publication-number">460</span> · DOI <span class="publication-number">10</span>.<span class="publication-number">1109</span>/LSP.<span class="publication-number">2024</span>.<span class="publication-number">3521663</span></p>
-                                    </li>
+                                    <li class="publication-content"><strong>Lijuan Chen</strong>, <strong>Jinnan Luo</strong>, <strong>Song Tang</strong>, Kaibo Shi, Ruimei Zhang, and Jun Cheng. “<span class="publication-title">Fuzzy-dependent soft-switched 𝐻∞ load frequency control for heterogeneous power systems with multiple-transmission delays</span>,” <em>Fuzzy Sets and Systems</em>, vol. 545, art. 110081, 2026. <span class="citation-doi">DOI: 10.1016/j.fss.2026.110081</span></li>
+                                    <li class="publication-content">Dengyan Luo, Yanping Xiang, Hu Wang, Luping Ji, <strong>Song Tang</strong>, and Mao Ye. “<span class="publication-title">Synergizing motion and depth: A distilled dual-branch network for moving infrared small target detection</span>,” <em>ISPRS Journal of Photogrammetry and Remote Sensing</em>, vol. 242, pp. 184–197, 2026. <span class="citation-doi">DOI: 10.1016/j.isprsjprs.2026.08.038</span></li>
+                                    <li class="publication-content"><strong>Song Tang</strong>, <strong>Jiuzheng Yang</strong>, Mao Ye, Boyu Wang, Yan Gan, and Xiatian Zhu. “<span class="publication-title">Source-Free Domain Adaptive Object Detection with Semantics Compensation</span>,” <em>Pattern Recognition</em>, vol. 179, part D, art. 113850, 2026. <span class="citation-doi">DOI: 10.1016/j.patcog.2026.113850</span></li>
+                                    <li class="publication-content">Renjie Li, Lihua Zhou, <strong>Song Tang</strong>, Yan Gan, and Mao Ye. “<span class="publication-title">Progressive category prototype optimization for black-box domain adaptation</span>,” <em>Neurocomputing</em>, vol. 697, art. 134242, 2026. <span class="citation-doi">DOI: 10.1016/j.neucom.2026.134242</span></li>
+                                    <li class="publication-content"><strong>Song Tang</strong>, <strong>Yunxiang Bai</strong>, <strong>Wenxin Su</strong>, Mao Ye, Jianwei Zhang, and Xiatian Zhu. “<span class="publication-title">Source-Free Domain Adaptation with Vision-Language Prior</span>,” <em>International Journal of Computer Vision (IJCV)</em>, vol. 134, no. 10, art. 433, 2026. <span class="citation-doi">DOI: 10.1007/s11263-026-03023-7</span></li>
+                                    <li class="publication-content">Lihua Zhou, Mao Ye, Nianxin Li, <strong>Song Tang</strong>, Xu-Qian Fan, Lei Deng, Zhen Lei, and Xiatian Zhu. “<span class="publication-title">From Point to Flow: Enhancing Unsupervised Domain Adaptation With Flow Classification</span>,” <em>IEEE Transactions on Circuits and Systems for Video Technology (TCSVT)</em>, vol. 36, no. 5, pp. 6319–6333, 2026. <span class="citation-doi">DOI: 10.1109/TCSVT.2025.3642573</span></li>
+                                    <li class="publication-content"><strong>Lijuan Chen</strong>, <strong>Yunxiang Bai</strong>, Ying Hu, Qiong Wang, and Xiaozhi Qi. “<span class="publication-title">Source-Free Domain Adaptation via Multimodal Space-Guided Alignment</span>,” <em>Pattern Recognition (PR)</em>, vol. 173, art. 112827, 2026. <span class="citation-doi">DOI: 10.1016/j.patcog.2025.112827</span></li>
+                                    <li class="publication-content">Ting Li, Shuaifeng Li, Tianwen Wu, Zhihong Rao, <strong>Song Tang</strong>, Luping Ji, and Mao Ye. “<span class="publication-title">Illumination-Aware Visible Generative Flows for Thermal Pedestrian Detection</span>,” <em>IEEE Transactions on Multimedia (TMM)</em>, vol. 28, pp. 8066–8079, 2026. <span class="citation-doi">DOI: 10.1109/TMM.2026.3677684</span></li>
+                                    <li class="publication-content">Zizhuang Zou, Mao Ye, Luping Ji, Lihua Zhou, <strong>Song Tang</strong>, Yan Gan, and Shuai Li. “<span class="publication-title">Long-Short Match for Lost Control in UAV Multi-Object Tracking</span>,” <em>IEEE Transactions on Multimedia (TMM)</em>, vol. 28, pp. 786–800, 2026. <span class="citation-doi">DOI: 10.1109/TMM.2025.3632642</span></li>
+                                    <li class="publication-content"><strong>Jinnan Luo</strong>, <strong>Lijuan Chen</strong>, Kaibo Shi, <strong>Song Tang</strong>, Ruimei Zhang, Jun Cheng, and Ju H. Park. “<span class="publication-title">Intelligent Event-Triggered H∞ Load Frequency Control for Power Systems With Multiple-Resource Delays</span>,” <em>IEEE Transactions on Circuits and Systems I: Regular Papers</em>, vol. 72, no. 7, pp. 3695–3705, 2025. <span class="citation-doi">DOI: 10.1109/TCSI.2024.3483553</span></li>
+                                    <li class="publication-content">Zhiyuan Ma, Jiwei Qin, <strong>Song Tang</strong>, Jinpeng Mi, and Dan Liu. “<span class="publication-title">Learning economically for Chinese word segmentation: tuning pretrained model via active learning and N-gram preference</span>,” <em>Neural Computing and Applications</em>, vol. 37, no. 19, pp. 14453–14470, 2025. <span class="citation-doi">DOI: 10.1007/s00521-025-11253-y</span></li>
+                                    <li class="publication-content"><strong>Song Tang</strong>, <strong>Wenxin Su</strong>, Yan Yang, <strong>Lijuan Chen</strong>, and Mao Ye. “<span class="publication-title">Model adaptation via credible local context representation</span>,” <em>CAAI Transactions on Intelligence Technology</em>, vol. 10, no. 3, pp. 638–651, 2025. <span class="citation-doi">DOI: 10.1049/cit2.12228</span></li>
+                                    <li class="publication-content">Yangkuiyi Zhang and <strong>Song Tang*</strong>. “<span class="publication-title">Gradual Geometry-Guided Knowledge Distillation for Source-Data-Free Domain Adaptation</span>,” <em>Mathematics</em>, vol. 13, no. 9, art. 1491, 2025. <span class="citation-doi">DOI: 10.3390/math13091491</span></li>
+                                    <li class="publication-content">Yan Gan, Chengqian Wu, Deqiang Ouyang, <strong>Song Tang</strong>, Mao Ye, and Tao Xiang. “<span class="publication-title">LESEP: Boosting Adversarial Transferability via Latent Encoding and Semantic Embedding Perturbations</span>,” <em>IEEE Transactions on Circuits and Systems for Video Technology</em>, vol. 35, no. 4, pp. 3368–3382, 2025. <span class="citation-doi">DOI: 10.1109/TCSVT.2024.3502693</span></li>
+                                    <li class="publication-content"><strong>Song Tang</strong>, <strong>Shaxu Yan</strong>, Xiaozhi Qi, <strong>Jianxin Gao</strong>, Mao Ye, Jianwei Zhang, and Xiatian Zhu. “<span class="publication-title">Few-Shot Medical Image Segmentation with High-Fidelity Prototypes</span>,” <em>Medical Image Analysis</em>, vol. 100, art. 103412, 2025. <span class="citation-doi">DOI: 10.1016/j.media.2024.103412</span></li>
+                                    <li class="publication-content">Yu Zhao, <strong>Song Tang</strong>, and Mao Ye. “<span class="publication-title">Adaptive Surveillance Video Compression With Background Hyperprior</span>,” <em>IEEE Signal Processing Letters</em>, vol. 32, pp. 456–460, 2025. <span class="citation-doi">DOI: 10.1109/LSP.2024.3521663</span></li>
+                                    <li class="publication-content">Songtao Li, Mao Ye, Luping Ji, <strong>Song Tang</strong>, Yan Gan, and Xiatian Zhu. “<span class="publication-title">Illumination Distribution-Aware Thermal Pedestrian Detection</span>,” <em>IEEE Transactions on Intelligent Transportation Systems</em>, vol. 25, no. 11, pp. 18688–18700, 2024. <span class="citation-doi">DOI: 10.1109/TITS.2024.3441628</span></li>
+                                    <li class="publication-content"><strong>Lijuan Chen</strong>, <strong>Mingchu Yu</strong>, <strong>Guozhao Kou</strong>, and <strong>Jinnan Luo</strong>. “<span class="publication-title">Ro2En: Robust Neural Environment Encoder for Domain Generalization of Fast Motion Planning</span>,” <em>Electronics</em>, vol. 13, no. 21, art. 4284, 2024. <span class="citation-doi">DOI: 10.3390/electronics13214284</span></li>
+                                    <li class="publication-content">Jie Liu, Jinzong Cui, Mao Ye, Xiatian Zhu, and <strong>Song Tang</strong>. “<span class="publication-title">Shooting condition insensitive unmanned aerial vehicle object detection</span>,” <em>Expert Systems with Applications (ESWA)</em>, vol. 246, art. 123221, 2024. <span class="citation-doi">DOI: 10.1016/j.eswa.2024.123221</span></li>
+                                    <li class="publication-content"><strong>Lijuan Chen</strong>, <strong>Mingchu Yu</strong>, <strong>Jinnan Luo</strong>, Jinpeng Mi, Kaibo Shi, and <strong>Song Tang</strong>. “<span class="publication-title">Dynamic Analysis and FPGA Implementation of a New Linear Memristor-Based Hyperchaotic System with Strong Complexity</span>,” <em>Mathematics</em>, vol. 12, no. 12, art. 1891, 2024. <span class="citation-doi">DOI: 10.3390/math12121891</span></li>
+                                    <li class="publication-content"><strong>Han Sun</strong>, <strong>Song Tang*</strong>, Xiaozhi Qi, Zhiyuan Ma, and <strong>Jianxin Gao</strong>. “<span class="publication-title">MCFilter: Feature Filter based on Motion-correlation for LiDAR SLAM</span>,” <em>Robotic Intelligence and Automation (RIA)</em>, vol. 44, no. 1, pp. 68–83, 2024. <span class="citation-doi">DOI: 10.1108/RIA-07-2023-0086</span></li>
+                                    <li class="publication-content">Zhiyuan Ma, Jiwei Qin, Meiqi Pan, <strong>Song Tang</strong>, Jinpeng Mi, and Dan Liu. “<span class="publication-title">Promoting Unified Generative Framework with Descriptive Prompts for Joint Multi-Intent Detection and Slot Filling</span>,” <em>Electronics</em>, vol. 13, no. 6, art. 1087, 2024. <span class="citation-doi">DOI: 10.3390/electronics13061087</span></li>
+                                    <li class="publication-content"><strong>Song Tang</strong>, <strong>An Chang</strong>, Fabian Zhang, Xiatian Zhu, Mao Ye, and Changshui Zhang. “<span class="publication-title">Source-Free Domain Adaptation via Target Prediction Distribution Searching</span>,” <em>International Journal of Computer Vision (IJCV)</em>, vol. 132, no. 3, pp. 654–672, 2024. <span class="citation-doi">DOI: 10.1007/s11263-023-01892-w</span></li>
+                                    <li class="publication-content">Lihua Zhou, Nianxin Li, Mao Ye, Xiatian Zhu, and <strong>Song Tang</strong>. “<span class="publication-title">Source-free domain adaptation with Class Prototype Discovery</span>,” <em>Pattern Recognition (PR)</em>, vol. 145, art. 109974, 2024. <span class="citation-doi">DOI: 10.1016/j.patcog.2023.109974</span></li>
+                                    <li class="publication-content"><strong>Song Tang</strong>, <strong>Yuji Shi</strong>, <strong>Zihao Song</strong>, Mao Ye, Changshui Zhang, and Jianwei Zhang. “<span class="publication-title">Progressive Source-Aware Transformer for Generalized Source-Free Domain Adaptation</span>,” <em>IEEE Transactions on Multimedia (TMM)</em>, vol. 26, pp. 4138–4152, 2024. <span class="citation-doi">DOI: 10.1109/TMM.2023.3321421</span></li>
+                                    <li class="publication-content"><strong>Song Tang</strong>, Yan Zou, Zihao Song, Jianzhi Lyu, Lijuan Chen, Mao Ye, Shouming Zhong, and Jianwei Zhang. “<span class="publication-title">Semantic consistency learning on manifold for source data-free unsupervised domain adaptation</span>,” <em>Neural Networks</em>, vol. 152, pp. 467–478, 2022. <span class="citation-doi">DOI: 10.1016/j.neunet.2022.05.015</span></li>
+                                    <li class="publication-content">Xinqiang Pan, Jiejun Wang, Zhen Deng, Yao Shuai, Wenbo Luo, Wen Luo, Qin Xie, Yao Xiao, <strong>Song Tang</strong>, Shuwen Jiang, Chuangui Wu, Feng Zhu, Jianwei Zhang, and Wanli Zhang. “<span class="publication-title">A Memristor‐Based Bioinspired Multimodal Sensory Memory System for Sensory Adaptation of Robots</span>,” <em>Advanced Intelligent Systems</em>, vol. 4, no. 7, art. 2200031, 2022. <span class="citation-doi">DOI: 10.1002/aisy.202200031</span></li>
+                                    <li class="publication-content">Jinpeng Mi, Jianzhi Lyu, <strong>Song Tang</strong>, Qingdu Li, and Jianwei Zhang. “<span class="publication-title">Interactive Natural Language Grounding via Referring Expression Comprehension and Scene Graph Parsing</span>,” <em>Frontiers in Neurorobotics</em>, vol. 14, art. 43, 2020. <span class="citation-doi">DOI: 10.3389/fnbot.2020.00043</span></li>
+                                    <li class="publication-content">Jinpeng Mi, Hongzhuo Liang, Nikolaos Katsakis, <strong>Song Tang</strong>, Qingdu Li, Changshui Zhang, and Jianwei Zhang. “<span class="publication-title">Intention-Related Natural Language Grounding via Object Affordance Detection and Intention Semantic Extraction</span>,” <em>Frontiers in Neurorobotics</em>, vol. 14, art. 26, 2020. <span class="citation-doi">DOI: 10.3389/fnbot.2020.00026</span></li>
+                                    <li class="publication-content">Yunfeng Ji, <strong>Song Tang*</strong>, Na Liu, Gang Wang, Qingdu Li, and Jianwei Zhang. “<span class="publication-title">Distributed Consensus of Networked Lagrangian Systems With Unknown Nonidentical Control Directions</span>,” <em>IEEE Access</em>, vol. 8, pp. 44590–44598, 2020. <span class="citation-doi">DOI: 10.1109/access.2020.2976903</span></li>
+                                    <li class="publication-content">Hao Liu, Qingjie Zhao, Jimmy T. Mbelwa, <strong>Song Tang</strong>, and Jianwei Zhang. “<span class="publication-title">Weighted two-step aggregated VLAD for image retrieval</span>,” <em>The Visual Computer</em>, vol. 35, no. 12, pp. 1783–1795, 2019. <span class="citation-doi">DOI: 10.1007/s00371-018-1573-z</span></li>
+                                    <li class="publication-content">Hao Liu, Qingjie Zhao, Cong Zhang, Jimmy T. Mbelwa, <strong>Song Tang</strong>, and Jianwei Zhang. “<span class="publication-title">Boosting VLAD with weighted fusion of local descriptors for image retrieval</span>,” <em>Multimedia Tools and Applications</em>, vol. 78, no. 9, pp. 11835–11855, 2019. <span class="citation-doi">DOI: 10.1007/s11042-018-6712-z</span></li>
+                                    <li class="publication-content">Jinpeng Mi, <strong>Song Tang</strong>, Zhen Deng, Michael Goerner, and Jianwei Zhang. “<span class="publication-title">Object affordance based multimodal fusion for natural Human-Robot interaction</span>,” <em>Cognitive Systems Research</em>, vol. 54, pp. 128–137, 2019. <span class="citation-doi">DOI: 10.1016/j.cogsys.2018.12.010</span></li>
+                                    <li class="publication-content"><strong>Song Tang</strong>, Mao Ye, Pei Xu, and Xudong Li. “<span class="publication-title">Adaptive pedestrian detection by predicting classifier</span>,” <em>Neural Computing and Applications</em>, vol. 31, no. 4, pp. 1189–1200, 2019. <span class="citation-doi">DOI: 10.1007/s00521-017-3152-z</span></li>
+                                    <li class="publication-content">Lijuan Chen, <strong>Song Tang</strong>, Qingdu Li, and Shouming Zhong. “<span class="publication-title">A new 4D hyperchaotic system with high complexity</span>,” <em>Mathematics and Computers in Simulation</em>, vol. 146, pp. 44–56, 2018. <span class="citation-doi">DOI: 10.1016/J.MATCOM.2017.10.002</span></li>
+                                    <li class="publication-content">Xudong Li, Mao Ye, Yiguang Liu, Feng Zhang, Dan Liu, and <strong>Song Tang</strong>. “<span class="publication-title">Accurate object detection using memory-based models in surveillance scenes</span>,” <em>Pattern Recognition</em>, vol. 67, pp. 73–84, 2017. <span class="citation-doi">DOI: 10.1016/j.patcog.2017.01.030</span></li>
+                                    <li class="publication-content"><strong>Song Tang</strong>, Lijuan Chen, Fangyan Yang, and Qingdu Li. “<span class="publication-title">Simple hyperchaotic memory system with large topological entropy</span>,” <em>Nonlinear Analysis: Modelling and Control</em>, vol. 22, no. 2, pp. 230–247, 2017. <span class="citation-doi">DOI: 10.15388/na.2017.2.6</span></li>
+                                    <li class="publication-content"><strong>Song Tang</strong>, Mao Ye, Ce Zhu, and Yiguang Liu. “<span class="publication-title">Adaptive pedestrian detection using convolutional neural network with dynamically adjusted classifier</span>,” <em>Journal of Electronic Imaging</em>, vol. 26, no. 01, pp. 1–9, 2017. <span class="citation-doi">DOI: 10.1117/1.jei.26.1.013012</span></li>
+                                    <li class="publication-content">Chenxue Yang, Mao Ye, <strong>Song Tang</strong>, Tao Xiang, and Zijian Liu. “<span class="publication-title">Semi-supervised low-rank representation for image classification</span>,” <em>Signal, Image and Video Processing</em>, vol. 11, no. 1, pp. 73–80, 2017. <span class="citation-doi">DOI: 10.1007/s11760-016-0895-4</span></li>
+                                    <li class="publication-content"><strong>唐宋</strong>, 陈利娟*, 陈志贤, and 叶茂. “<span class="publication-title">基于目标域局部近邻几何信息的域自适应图像分类方法</span>,” <em>计算机应用</em>, vol. 37, no. 4, pp. 1164–1168, 2017. <span class="citation-doi">DOI: 10.11772/j.issn.1001-9081.2017.04.1164</span></li>
+                                    <li class="publication-content"><strong>唐宋</strong>, 叶茂, and 李旭冬. “<span class="publication-title">领域自适应目标识别综述</span>,” <em>中兴通讯技术</em>, vol. 23, no. 4, pp. 25–31, 2017. <span class="citation-doi">DOI: 10.3969/j.issn.1009-6868.2017.04.005</span></li>
+                                    <li class="publication-content"><strong>Song Tang</strong>, Mao Ye, Qihe Liu, and Fan Li. “<span class="publication-title">Domain adaptation of image classification based on collective target nearest-neighbor representation</span>,” <em>Journal of Electronic Imaging</em>, vol. 25, no. 03, pp. 1–7, 2016. <span class="citation-doi">DOI: 10.1117/1.jei.25.3.033006</span></li>
+                                    <li class="publication-content">Qingdu Li, Shiyi Hu, <strong>Song Tang</strong>, and Guang Zeng. “<span class="publication-title">Hyperchaos and horseshoe in a 4D memristive system with a line of equilibria and its implementation</span>,” <em>International Journal of Circuit Theory and Applications</em>, vol. 42, no. 11, pp. 1172–1188, 2014. <span class="citation-doi">DOI: 10.1002/CTA.1912</span></li>
+                                    <li class="publication-content">Chenxue Yang, Mao Ye, Xudong Li, Zijian Liu, <strong>Song Tang</strong>, and Tao Li. “<span class="publication-title">Robust low‐rank image representations by deep matrix decompositions</span>,” <em>Electronics Letters</em>, vol. 50, no. 24, pp. 1843–1845, 2014. <span class="citation-doi">DOI: 10.1049/el.2014.2873</span></li>
+                                    <li class="publication-content">Qingdu Li, <strong>Song Tang</strong>, and Xiao-Song Yang. “<span class="publication-title">Hyperchaotic set in continuous chaos–hyperchaos transition</span>,” <em>Communications in Nonlinear Science and Numerical Simulation</em>, vol. 19, no. 10, pp. 3718–3734, 2014. <span class="citation-doi">DOI: 10.1016/J.CNSNS.2014.03.001</span></li>
+                                    <li class="publication-content">Qingdu Li, <strong>Song Tang</strong>, Hongzheng Zeng, and Tingting Zhou. “<span class="publication-title">On hyperchaos in a small memristive neural network</span>,” <em>Nonlinear Dynamics</em>, vol. 78, no. 2, pp. 1087–1099, 2014. <span class="citation-doi">DOI: 10.1007/S11071-014-1498-7</span></li>
+                                    <li class="publication-content">Qingdu Li, <strong>Song Tang</strong>, and Xiao-Song Yang. “<span class="publication-title">New bifurcations in the simplest passive walking model</span>,” <em>Chaos: An Interdisciplinary Journal of Nonlinear Science</em>, vol. 23, no. 4, art. 043110, 2013. <span class="citation-doi">DOI: 10.1063/1.4824975</span></li>
+                                    <li class="publication-content">徐桂兰, <strong>唐宋*</strong>, and 杨芳艳. “<span class="publication-title">基于拓扑马蹄理论的双耦合振子系统混沌现象研究</span>,” <em>计算机应用</em>, vol. 33, no. 2, pp. 304–307, 2013. <span class="citation-doi">DOI: 10.3724/SP.J.1087.2013.00304</span></li>
+                                    <li class="publication-content">Fangyan Yang, <strong>Song Tang*</strong>, and Guilan Xu. “<span class="publication-title">Horseshoe Chaos in a 3D Neural Network with Different Activation Functions</span>,” <em>Discrete Dynamics in Nature and Society</em>, vol. 2013, pp. 1–6, 2013. <span class="citation-doi">DOI: 10.1155/2013/430963</span></li>
+                                    <li class="publication-content">李清都 and <strong>唐宋</strong>. “<span class="publication-title">三维超混沌映射拓扑马蹄寻找算法及应用</span>,” <em>物理学报</em>, vol. 62, no. 2, art. 020510, 2013. <span class="citation-doi">DOI: 10.7498/aps.62.020510</span></li>
+                                    <li class="publication-content">徐桂兰, <strong>唐宋*</strong>, and 李清都. “<span class="publication-title">基于相互作用的耦合振子群体动力系统仿真</span>,” <em>计算机仿真</em>, vol. 30, no. 12, pp. 219–223, 2013.</li>
+                                    <li class="publication-content"><strong>唐宋*</strong>, 徐桂兰, and 李清都. “<span class="publication-title">基于高维超混沌系统和矩阵张量积的图像分组加密新算法</span>,” <em>计算机应用</em>, vol. 32, no. 8, pp. 2262–2264, 2012. <span class="citation-doi">DOI: 10.3724/SP.J.1087.2012.02262</span></li>
                                 </ol>
                             </section>
 
-                            <section class="publication-section" aria-labelledby="publications-2024">
-                                <h2 id="publications-2024" class="publication-year-heading"><span class="publication-number">2024</span></h2>
+                            <section class="publication-section" aria-labelledby="publications-other">
+                                <h2 id="publications-other">Books</h2>
                                 <ol class="publication-list" reversed>
-                                    <li class="publication-content">
-                                        <a class="publication-title" href="https://proceedings.neurips.cc/paper_files/paper/2024/hash/2ce4f0b8e24c45318352068603153590-Abstract-Conference.html">Cloud Object Detector Adaptation by Integrating Different Source Knowledge</a>
-                                        <p class="publication-autors">S. Li, M. Ye, L. Zhou, N. Li, S. Xiao, <strong>S. Tang</strong> and Xiatian Zhu</p>
-                                        <p class="publication-journal">Advances in Neural Information Processing Systems (NeurIPS)</p>
-                                        <p class="publication-details">Vol. <span class="publication-number">37</span> · pp. <span class="publication-number">25251</span>–<span class="publication-number">25283</span> · DOI <span class="publication-number">10</span>.<span class="publication-number">52202</span>/<span class="publication-number">079017</span>-<span class="publication-number">0796</span></p>
-                                    </li>
-                                    <li class="publication-content">
-                                        <a class="publication-title" href="https://doi.org/10.1109/TITS.2024.3441628">Illumination Distribution-Aware Thermal Pedestrian Detection</a>
-                                        <p class="publication-autors">S. Li, M. Ye, L. Ji, <strong>S. Tang</strong>, Yan Gan and Xiatian Zhu</p>
-                                        <p class="publication-journal">IEEE Transactions on Intelligent Transportation Systems</p>
-                                        <p class="publication-details">Vol. <span class="publication-number">25</span> · No. <span class="publication-number">11</span> · pp. <span class="publication-number">18688</span>–<span class="publication-number">18700</span> · DOI <span class="publication-number">10</span>.<span class="publication-number">1109</span>/TITS.<span class="publication-number">2024</span>.<span class="publication-number">3441628</span></p>
-                                    </li>
-                                    <li class="publication-content">
-                                        <a class="publication-title" href="https://www.mdpi.com/2079-9292/13/21/4284">Ro2En: Robust Neural Environment Encoder for Domain Generalization of Fast Motion Planning</a>
-                                        <p class="publication-autors"><strong>L. Chen</strong>, <strong>M. Yu</strong>, <strong>G. Kou</strong> and <strong>J. Luo*</strong></p>
-                                        <p class="publication-journal">Electronics</p>
-                                        <p class="publication-details">Vol. <span class="publication-number">13</span> · No. <span class="publication-number">21</span> · Article no. <span class="publication-number">4284</span> · DOI <span class="publication-number">10</span>.<span class="publication-number">3390</span>/electronics<span class="publication-number">13214284</span></p>
-                                    </li>
-                                    <li class="publication-content">
-                                        <a class="publication-title" href="https://doi.org/10.1145/3664647.3681123">Adversarial Experts Model for Black-box Domain Adaptation</a>
-                                        <p class="publication-autors">S. Xiao, M. Ye, Q. He, S. Li, <strong>S. Tang</strong> and X. Zhu</p>
-                                        <p class="publication-journal">ACM Multimedia (ACM-MM)</p>
-                                        <p class="publication-details">pp. <span class="publication-number">8982</span>–<span class="publication-number">8991</span> · DOI <span class="publication-number">10</span>.<span class="publication-number">1145</span>/<span class="publication-number">3664647</span>.<span class="publication-number">3681123</span></p>
-                                    </li>
-                                    <li class="publication-content">
-                                        <a class="publication-title" href="https://doi.org/10.1016/j.eswa.2024.123221">Shooting condition insensitive unmanned aerial vehicle object detection</a>
-                                        <p class="publication-autors">J. Liu, J. Cui, M. Ye, X. Zhu and <strong>S. Tang</strong></p>
-                                        <p class="publication-journal">Expert Systems with Applications (ESWA)</p>
-                                        <p class="publication-details">Vol. <span class="publication-number">246</span> · Article no. <span class="publication-number">123221</span> · DOI <span class="publication-number">10</span>.<span class="publication-number">1016</span>/j.eswa.<span class="publication-number">2024</span>.<span class="publication-number">123221</span></p>
-                                    </li>
-                                    <li class="publication-content">
-                                        <a class="publication-title" href="https://www.mdpi.com/2227-7390/12/12/1891">Dynamic Analysis and FPGA Implementation of a New Linear Memristor-Based Hyperchaotic System with Strong Complexity</a>
-                                        <p class="publication-autors"><strong>L. Chen</strong>, <strong>M. Yu</strong>, <strong>J. Luo*</strong>, J. Mi, K. Shi, <strong>S. Tang</strong></p>
-                                        <p class="publication-journal">Mathematics</p>
-                                        <p class="publication-details">Vol. <span class="publication-number">12</span> · No. <span class="publication-number">12</span> · Article no. <span class="publication-number">1891</span> · DOI <span class="publication-number">10</span>.<span class="publication-number">3390</span>/math<span class="publication-number">12121891</span></p>
-                                    </li>
-                                    <li class="publication-content">
-                                        <a class="publication-title" href="https://openaccess.thecvf.com/content/CVPR2024/html/Tang_Source-Free_Domain_Adaptation_with_Frozen_Multimodal_Foundation_Model_CVPR_2024_paper.html">Source-Free Domain Adaptation with Frozen Multimodal Foundation Model</a>
-                                        <p class="publication-autors"><strong>S. Tang</strong>, <strong>W. Su</strong>, M. Ye and X. Zhu</p>
-                                        <p class="publication-journal">IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR)</p>
-                                        <p class="publication-details">pp. <span class="publication-number">23711</span>–<span class="publication-number">23720</span> · DOI <span class="publication-number">10</span>.<span class="publication-number">1109</span>/CVPR<span class="publication-number">52733</span>.<span class="publication-number">2024</span>.<span class="publication-number">02238</span></p>
-                                    </li>
-                                    <li class="publication-content">
-                                        <a class="publication-title" href="https://doi.org/10.1108/RIA-07-2023-0086">MCFilter: Feature Filter based on Motion-correlation for LiDAR SLAM</a>
-                                        <p class="publication-autors"><strong>H. Sun</strong>, <strong>S. Tang*</strong>, X. Qi, Z. Ma and <strong>J. Gao</strong></p>
-                                        <p class="publication-journal">Robotic Intelligence and Automation (RIA)</p>
-                                        <p class="publication-details">Vol. <span class="publication-number">44</span> · No. <span class="publication-number">1</span> · pp. <span class="publication-number">68</span>–<span class="publication-number">83</span> · DOI <span class="publication-number">10</span>.<span class="publication-number">1108</span>/RIA-<span class="publication-number">07</span>-<span class="publication-number">2023</span>-<span class="publication-number">0086</span></p>
-                                    </li>
-                                    <li class="publication-content">
-                                        <a class="publication-title" href="https://link.springer.com/article/10.1007/s11263-023-01892-w">Source-Free Domain Adaptation via Target Prediction Distribution Searching</a>
-                                        <p class="publication-autors"><strong>S. Tang</strong>, <strong>A. Chang</strong>, F. Zhang, X. Zhu, M. Ye and C. Zhang</p>
-                                        <p class="publication-journal">International Journal of Computer Vision (IJCV)</p>
-                                        <p class="publication-details">Vol. <span class="publication-number">132</span> · No. <span class="publication-number">3</span> · pp. <span class="publication-number">654</span>–<span class="publication-number">672</span> · DOI <span class="publication-number">10</span>.<span class="publication-number">1007</span>/s<span class="publication-number">11263</span>-<span class="publication-number">023</span>-<span class="publication-number">01892</span>-w</p>
-                                    </li>
-                                    <li class="publication-content">
-                                        <a class="publication-title" href="https://www.mdpi.com/2079-9292/13/6/1087">Promoting Unified Generative Framework with Descriptive Prompts for Joint Multi-Intent Detection and Slot Filling</a>
-                                        <p class="publication-autors">Z. Ma*, J. Qin, M. Pan, <strong>S. Tang</strong>, J. Mi, D. Liu</p>
-                                        <p class="publication-journal">Electronics</p>
-                                        <p class="publication-details">Vol. <span class="publication-number">13</span> · No. <span class="publication-number">6</span> · Article no. <span class="publication-number">1087</span> · DOI <span class="publication-number">10</span>.<span class="publication-number">3390</span>/electronics<span class="publication-number">13061087</span></p>
-                                    </li>
-                                    <li class="publication-content">
-                                        <a class="publication-title" href="https://www.sciencedirect.com/science/article/abs/pii/S0031320323006726">Source-free domain adaptation with Class Prototype Discovery</a>
-                                        <p class="publication-autors">L. Zhou, N. Li, M. Ye, X. Zhu, <strong>S. Tang</strong></p>
-                                        <p class="publication-journal">Pattern Recognition (PR)</p>
-                                        <p class="publication-details">Vol. <span class="publication-number">145</span> · Article no. <span class="publication-number">109974</span> · DOI <span class="publication-number">10</span>.<span class="publication-number">1016</span>/j.patcog.<span class="publication-number">2023</span>.<span class="publication-number">109974</span></p>
-                                    </li>
-                                    <li class="publication-content">
-                                        <a class="publication-title" href="https://ieeexplore.ieee.org/abstract/document/10269002">Progressive Source-Aware Transformer for Generalized Source-Free Domain Adaptation</a>
-                                        <p class="publication-autors"><strong>S. Tang</strong>, <strong>Y. Shi</strong>, <strong>Z. Song</strong>, M. Ye, C. Zhang and Jianwei Zhang</p>
-                                        <p class="publication-journal">IEEE Transactions on Multimedia (TMM)</p>
-                                        <p class="publication-details">Vol. <span class="publication-number">26</span> · pp. <span class="publication-number">4138</span>–<span class="publication-number">4152</span> · DOI <span class="publication-number">10</span>.<span class="publication-number">1109</span>/TMM.<span class="publication-number">2023</span>.<span class="publication-number">3321421</span></p>
-                                    </li>
+                                    <li class="publication-content">叶茂, <strong>唐宋</strong>, and 李旭冬. “<span class="publication-title">领域自适应目标检测方法与应用</span>,” <em>科学出版社</em>, ISBN 978-7-03-057639-2, 2019.</li>
+                                </ol>
+                            </section>
+
+                            <section class="publication-section" aria-labelledby="publications-preprint">
+                                <h2 id="publications-preprint">Preprints and Manuscripts</h2>
+                                <ol class="publication-list" reversed>
+                                    <li class="publication-content">Kaixiang Zhao, Mao Ye, Lihua Zhou, Hu Wang, Luping Ji, <strong>Song Tang</strong>, and Xiatian Zhu. “<span class="publication-title">FACTOR: Counterfactual Training-Free Test-Time Adaptation for Open-Vocabulary Object Detection</span>,” <em>arXiv:2605.03294</em>, 2026.</li>
+                                    <li class="publication-content">Ruizhi Pu, Yuanhang Yao, <strong>Song Tang</strong>, Charles Ling, and Boyu Wang. “<span class="publication-title">Enhancing Deep Imbalanced Regression via Frobenius Norm Regularization</span>,” <em>OpenReview manuscript</em>, 2026.</li>
+                                    <li class="publication-content"><strong>Song Tang</strong>, Chunxiao Zu, Wenxin Su, Yuan Dong, Mao Ye, Yan Gan, and Xiatian Zhu. “<span class="publication-title">Is Foreground Prototype Sufficient? Few-Shot Medical Image Segmentation with Background-Fused Prototype</span>,” <em>arXiv:2412.02983</em>, 2024.</li>
+                                    <li class="publication-content"><strong>Song Tang</strong>, Yan Yang, Zhiyuan Ma, Norman Hendrich, Fanyu Zeng, Shuzhi Sam Ge, Changshui Zhang, and Jianwei Zhang. “<span class="publication-title">Nearest Neighborhood-Based Deep Clustering for Source Data-absent Unsupervised Domain Adaptation</span>,” <em>arXiv:2107.12585</em>, 2021.</li>
                                 </ol>
                             </section>
 
